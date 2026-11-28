@@ -105,7 +105,7 @@ fun Frise(serie: Serie, courant: Int, modifier: Modifier = Modifier) {
                 while (an <= anFin) {
                     val xa = x(an.toFloat())
                     drawLine(Color(0xFF757575), Offset(xa, 70f * px), Offset(xa, 76f * px), strokeWidth = px)
-                    val t = tm.measure(AnnotatedString(an.toString()), TextStyle(fontSize = 10.sp, color = Color(0xFF616161)))
+                    val t = tm.measure(AnnotatedString(if (an == 0) "J.-C." else anneeTxt(an)), TextStyle(fontSize = 10.sp, color = Color(0xFF616161)))
                     drawText(t, topLeft = Offset(xa - t.size.width / 2f, 78f * px))
                     an += pas
                 }

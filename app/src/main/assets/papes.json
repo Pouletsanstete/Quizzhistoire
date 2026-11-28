@@ -1,0 +1,195 @@
+{
+ "id": "papes",
+ "titre": "Papes depuis 1800",
+ "groupeLabel": "Nationalité",
+ "debutLabel": "Début du pontificat (année)",
+ "finLabel": "Fin du pontificat (année)",
+ "qAnnee": "Qui était pape en %d ?",
+ "qSucc": "Qui a succédé à %s ?",
+ "qPred": "Qui a précédé %s ?",
+ "qGroupe": "Quelle est la nationalité de %s ?",
+ "qSurnom": "Quel pape est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux papes a été élu en premier ?",
+ "items": [
+  {
+   "n": "Pie VII",
+   "d": 1800,
+   "f": 1823,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il sacre Napoléon en 1804.",
+    "Il est retenu prisonnier par Napoléon."
+   ]
+  },
+  {
+   "n": "Léon XII",
+   "d": 1823,
+   "f": 1829,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il proclame le jubilé de 1825."
+   ]
+  },
+  {
+   "n": "Pie VIII",
+   "d": 1829,
+   "f": 1830,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Son pontificat dure moins de deux ans."
+   ]
+  },
+  {
+   "n": "Grégoire XVI",
+   "d": 1831,
+   "f": 1846,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il est le dernier pape à avoir été élu sans être évêque."
+   ]
+  },
+  {
+   "n": "Pie IX",
+   "d": 1846,
+   "f": 1878,
+   "g": "Italien",
+   "s": "Pio Nono",
+   "fa": [
+    "Il a l'un des plus longs pontificats de l'histoire : plus de 31 ans.",
+    "Il proclame l'Immaculée Conception en 1854.",
+    "Le concile Vatican I (1870) définit l'infaillibilité pontificale."
+   ]
+  },
+  {
+   "n": "Léon XIII",
+   "d": 1878,
+   "f": 1903,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "L'encyclique Rerum novarum (1891) porte sur la question sociale.",
+    "Il a vécu 93 ans."
+   ]
+  },
+  {
+   "n": "Pie X",
+   "d": 1903,
+   "f": 1914,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il est canonisé en 1954."
+   ]
+  },
+  {
+   "n": "Benoît XV",
+   "d": 1914,
+   "f": 1922,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il est pape pendant la Première Guerre mondiale et appelle à la paix."
+   ]
+  },
+  {
+   "n": "Pie XI",
+   "d": 1922,
+   "f": 1939,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Les accords du Latran (1929) créent l'État de la Cité du Vatican."
+   ]
+  },
+  {
+   "n": "Pie XII",
+   "d": 1939,
+   "f": 1958,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il est pape pendant la Seconde Guerre mondiale.",
+    "Il proclame le dogme de l'Assomption en 1950."
+   ]
+  },
+  {
+   "n": "Jean XXIII",
+   "d": 1958,
+   "f": 1963,
+   "g": "Italien",
+   "s": "le Bon Pape",
+   "fa": [
+    "Il convoque le concile Vatican II."
+   ]
+  },
+  {
+   "n": "Paul VI",
+   "d": 1963,
+   "f": 1978,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Il clôt le concile Vatican II.",
+    "Il est le premier pape à voyager en avion."
+   ]
+  },
+  {
+   "n": "Jean-Paul Ier",
+   "d": 1978,
+   "f": 1978,
+   "g": "Italien",
+   "s": "",
+   "fa": [
+    "Son pontificat dure 33 jours.",
+    "Il est le premier pape à avoir choisi un double prénom."
+   ]
+  },
+  {
+   "n": "Jean-Paul II",
+   "d": 1978,
+   "f": 2005,
+   "g": "Polonais",
+   "s": "",
+   "fa": [
+    "Il est le premier pape non italien depuis 1523.",
+    "Il est canonisé en 2014."
+   ]
+  },
+  {
+   "n": "Benoît XVI",
+   "d": 2005,
+   "f": 2013,
+   "g": "Allemand",
+   "s": "",
+   "fa": [
+    "Il s'appelait Joseph Ratzinger.",
+    "Il renonce à sa charge en 2013, ce qui n'était pas arrivé depuis plusieurs siècles."
+   ]
+  },
+  {
+   "n": "François",
+   "d": 2013,
+   "f": 2025,
+   "g": "Argentin",
+   "s": "",
+   "fa": [
+    "Il est le premier pape jésuite et le premier originaire d'Amérique latine.",
+    "Il meurt en avril 2025."
+   ]
+  },
+  {
+   "n": "Léon XIV",
+   "d": 2025,
+   "g": "Américain",
+   "s": "",
+   "fa": [
+    "Il s'appelle Robert Francis Prevost.",
+    "Il est le premier pape originaire des États-Unis."
+   ]
+  }
+ ]
+}

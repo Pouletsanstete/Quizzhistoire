@@ -12,6 +12,9 @@ import java.util.Locale
 
 const val ANNEE_COURANTE = 2026
 
+/** Année lisible : les années négatives sont avant Jésus-Christ. */
+fun anneeTxt(a: Int): String = if (a < 0) "${-a} av. J.-C." else a.toString()
+
 data class Dirigeant(
     val nom: String,
     val debut: Int,
@@ -24,8 +27,10 @@ data class Dirigeant(
 
     val periode: String
         get() = when {
-            fin == null -> "depuis $debut"
-            fin == debut -> "$debut"
+            fin == null -> "depuis ${anneeTxt(debut)}"
+            fin == debut -> anneeTxt(debut)
+            debut < 0 && fin < 0 -> "${-debut}-${-fin} av. J.-C."
+            debut < 0 -> "${anneeTxt(debut)} - $fin"
             else -> "$debut-$fin"
         }
 }
@@ -42,6 +47,7 @@ data class Serie(
     val qGroupe: String,            // « À quelle dynastie appartient %s ? »
     val qSurnom: String,            // « Quel roi est surnommé « %s » ? »
     val qOrdre: String,
+    val complet: Boolean,           // false : liste partielle (pas de questions successeur/prédécesseur)
     val items: List<Dirigeant>
 ) {
     val groupes: List<String> get() = items.map { it.groupe }.distinct()
@@ -77,6 +83,7 @@ fun chargerSerie(ctx: Context, fichier: String): Serie {
         qGroupe = o.optString("qGroupe", "À quel groupe appartient %s ?"),
         qSurnom = o.optString("qSurnom", "Qui est surnommé « %s » ?"),
         qOrdre = o.optString("qOrdre", "Lequel est arrivé en premier ?"),
+        complet = o.optBoolean("complet", true),
         items = items
     )
 }
@@ -133,7 +140,7 @@ fun correspondA(reponse: String, attendu: String): Boolean =
     correspond(sansArticle(reponse), sansArticle(attendu))
 
 fun anneeJuste(reponse: String, valeur: Int): Boolean =
-    reponse.filter { it.isDigit() }.toIntOrNull() == valeur
+    reponse.filter { it.isDigit() }.toIntOrNull() == kotlin.math.abs(valeur)
 
 /** Surnom : un des surnoms acceptés, article facultatif. */
 fun surnomJuste(reponse: String, d: Dirigeant): Boolean =
@@ -246,6 +253,7 @@ fun modesDisponibles(s: Serie): List<ModeH> = ModeH.entries.filter { m ->
     when (m) {
         ModeH.GROUPE -> s.groupes.size >= 2
         ModeH.SURNOM -> s.items.any { surnomUnique(s, it) }
+        ModeH.SUCCESSEUR, ModeH.PREDECESSEUR -> s.complet
         else -> true
     }
 }
@@ -268,7 +276,7 @@ fun genererQuestionsH(s: Serie, nb: Int, modes: List<ModeH>): List<QH> {
 fun enonce(s: Serie, q: QH): String {
     val d = s.items[q.idx]
     return when (q.mode) {
-        ModeH.ANNEE -> s.qAnnee.format(q.annee)
+        ModeH.ANNEE -> s.qAnnee.replace("%d", anneeTxt(q.annee))
         ModeH.GROUPE -> s.qGroupe.format(d.nom)
         ModeH.SUCCESSEUR -> s.qSucc.format(d.nom)
         ModeH.PREDECESSEUR -> s.qPred.format(d.nom)

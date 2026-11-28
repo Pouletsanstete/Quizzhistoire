@@ -245,8 +245,8 @@ fun EcranQuestionH(
                         ChampFiche.SURNOM -> "Surnom"
                     }
                     val attendu = when (c) {
-                        ChampFiche.DEBUT -> d.debut.toString()
-                        ChampFiche.FIN -> d.fin.toString()
+                        ChampFiche.DEBUT -> anneeTxt(d.debut)
+                        ChampFiche.FIN -> d.fin?.let { anneeTxt(it) } ?: ""
                         ChampFiche.GROUPE -> d.groupe
                         ChampFiche.SURNOM -> d.surnoms.first()
                     }
