@@ -1,0 +1,123 @@
+{
+ "id": "chanceliers",
+ "titre": "Chanceliers allemands",
+ "groupeLabel": "Parti",
+ "debutLabel": "Début du mandat (année)",
+ "finLabel": "Fin du mandat (année)",
+ "qAnnee": "Qui était chancelier de la République fédérale d'Allemagne en %d ?",
+ "qSucc": "Qui a succédé à %s à la chancellerie ?",
+ "qPred": "Qui a précédé %s à la chancellerie ?",
+ "qGroupe": "De quel parti est issu %s ?",
+ "qSurnom": "Quel chancelier est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux chanceliers est arrivé au pouvoir en premier ?",
+ "items": [
+  {
+   "n": "Konrad Adenauer",
+   "d": 1949,
+   "f": 1963,
+   "g": "CDU",
+   "s": "Der Alte|le Vieux",
+   "fa": [
+    "Premier chancelier de la République fédérale d'Allemagne.",
+    "Il signe le traité de l'Élysée avec de Gaulle en 1963."
+   ]
+  },
+  {
+   "n": "Ludwig Erhard",
+   "d": 1963,
+   "f": 1966,
+   "g": "CDU",
+   "s": "",
+   "fa": [
+    "Il est considéré comme le père du « miracle économique » allemand."
+   ]
+  },
+  {
+   "n": "Kurt Georg Kiesinger",
+   "d": 1966,
+   "f": 1969,
+   "g": "CDU",
+   "s": "",
+   "fa": [
+    "Il dirige une grande coalition entre la CDU et le SPD."
+   ]
+  },
+  {
+   "n": "Willy Brandt",
+   "d": 1969,
+   "f": 1974,
+   "g": "SPD",
+   "s": "",
+   "fa": [
+    "Il mène l'Ostpolitik, politique d'ouverture vers l'Est.",
+    "Il s'agenouille devant le monument du ghetto de Varsovie en 1970.",
+    "Il reçoit le prix Nobel de la paix en 1971."
+   ]
+  },
+  {
+   "n": "Helmut Schmidt",
+   "d": 1974,
+   "f": 1982,
+   "g": "SPD",
+   "s": "",
+   "fa": [
+    "Il affronte le terrorisme de la Fraction armée rouge en 1977.",
+    "Il est renversé par un vote de défiance en 1982."
+   ]
+  },
+  {
+   "n": "Helmut Kohl",
+   "d": 1982,
+   "f": 1998,
+   "g": "CDU",
+   "s": "",
+   "fa": [
+    "Il est le chancelier de la réunification allemande en 1990.",
+    "Il reste chancelier pendant 16 ans."
+   ]
+  },
+  {
+   "n": "Gerhard Schröder",
+   "d": 1998,
+   "f": 2005,
+   "g": "SPD",
+   "s": "",
+   "fa": [
+    "Il lance l'Agenda 2010 de réformes.",
+    "Il s'oppose à la guerre d'Irak en 2003."
+   ]
+  },
+  {
+   "n": "Angela Merkel",
+   "d": 2005,
+   "f": 2021,
+   "g": "CDU",
+   "s": "Mutti",
+   "fa": [
+    "Elle est la première femme chancelière.",
+    "Elle reste chancelière pendant 16 ans."
+   ],
+   "x": "F"
+  },
+  {
+   "n": "Olaf Scholz",
+   "d": 2021,
+   "f": 2025,
+   "g": "SPD",
+   "s": "",
+   "fa": [
+    "Il dirige une coalition entre le SPD, les Verts et le FDP.",
+    "Il est chancelier au début de la guerre en Ukraine en 2022."
+   ]
+  },
+  {
+   "n": "Friedrich Merz",
+   "d": 2025,
+   "g": "CDU",
+   "s": "",
+   "fa": [
+    "Il est élu chancelier en mai 2025."
+   ]
+  }
+ ]
+}

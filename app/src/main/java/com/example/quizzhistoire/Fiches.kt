@@ -79,7 +79,7 @@ fun EcranFichesH(categorie: Categorie) {
                 }
             }
             Spacer(Modifier.height(12.dp))
-            BlocFrise(serie, i)
+            BlocFrise(serie, i, onChoix = { ouvert = it })
             if (d.notes.isNotEmpty()) {
                 Spacer(Modifier.height(12.dp))
                 Card(Modifier.fillMaxWidth()) {
