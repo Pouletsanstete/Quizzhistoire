@@ -224,6 +224,7 @@ fun EcranQuestionH(
     var choisi by remember(q) { mutableStateOf<String?>(null) }
     var valide by remember(q) { mutableStateOf(false) }
     var correct by remember(q) { mutableStateOf(false) }
+    var selFrise by remember(q) { mutableStateOf<Int?>(null) }
 
     Column(Modifier.fillMaxSize().padding(16.dp)) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
@@ -245,8 +246,8 @@ fun EcranQuestionH(
                         ChampFiche.SURNOM -> "Surnom"
                     }
                     val attendu = when (c) {
-                        ChampFiche.DEBUT -> d.debut.toString()
-                        ChampFiche.FIN -> d.fin.toString()
+                        ChampFiche.DEBUT -> anneeTxt(d.debut)
+                        ChampFiche.FIN -> d.fin?.let { anneeTxt(it) } ?: ""
                         ChampFiche.GROUPE -> d.groupe
                         ChampFiche.SURNOM -> d.surnoms.first()
                     }
@@ -291,7 +292,11 @@ fun EcranQuestionH(
         if (valide) {
             // où se situe la bonne réponse dans l'histoire
             val ib = if (q.mode == ModeH.FICHE) q.idx else serie.items.indexOfFirst { it.nom == q.bonne }.coerceAtLeast(0)
-            Frise(serie, ib)
+            Frise(serie, ib, onChoix = { selFrise = it })
+            selFrise?.let { k ->
+                val o = serie.items[k]
+                Text("${o.nom} : ${o.periode} (${o.groupe})", fontSize = 13.sp, fontWeight = FontWeight.Bold)
+            }
             Spacer(Modifier.height(6.dp))
         }
         if (!valide) {

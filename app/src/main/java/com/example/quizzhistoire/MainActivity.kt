@@ -28,7 +28,11 @@ val CATEGORIES = listOf(
     Categorie("republique4", "4e République", "republique4.json", true),
     Categorie("republique5", "5e République", "republique5.json", true),
     Categorie("souverains_anglais", "Souverains anglais", "souverains_anglais.json", true),
-    Categorie("presidents_us", "Présidents américains", "presidents_us.json", true)
+    Categorie("presidents_us", "Présidents américains", "presidents_us.json", true),
+    Categorie("empereurs", "Empereurs romains", "empereurs.json", true),
+    Categorie("papes", "Papes depuis 1800", "papes.json", true),
+    Categorie("pm_britanniques", "Premiers ministres britanniques", "pm_britanniques.json", true),
+    Categorie("chanceliers", "Chanceliers allemands", "chanceliers.json", true)
 )
 
 enum class Ecran { MENU, LISTE_QUIZ, QUIZ, FICHES_CHOIX, FICHES }

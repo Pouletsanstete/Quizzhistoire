@@ -74,12 +74,12 @@ fun EcranFichesH(categorie: Categorie) {
                     LigneFiche("Période", d.periode)
                     LigneFiche(serie.groupeLabel, d.groupe)
                     if (d.surnoms.isNotEmpty()) LigneFiche("Surnom", d.surnoms.joinToString(" · "))
-                    if (i > 0) LigneFiche("Précédent", serie.items[i - 1].nom)
-                    if (i < n - 1) LigneFiche("Suivant", serie.items[i + 1].nom)
+                    if (serie.complet && i > 0) LigneFiche("Précédent", serie.items[i - 1].nom)
+                    if (serie.complet && i < n - 1) LigneFiche("Suivant", serie.items[i + 1].nom)
                 }
             }
             Spacer(Modifier.height(12.dp))
-            BlocFrise(serie, i)
+            BlocFrise(serie, i, onChoix = { ouvert = it })
             if (d.notes.isNotEmpty()) {
                 Spacer(Modifier.height(12.dp))
                 Card(Modifier.fillMaxWidth()) {

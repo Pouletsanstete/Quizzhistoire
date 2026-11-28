@@ -1,0 +1,415 @@
+{
+ "id": "empereurs",
+ "titre": "Empereurs romains",
+ "groupeLabel": "Dynastie",
+ "debutLabel": "Début du règne (année)",
+ "finLabel": "Fin du règne (année)",
+ "complet": false,
+ "qAnnee": "Qui était empereur romain en %d ?",
+ "qSucc": "Qui a succédé à %s ?",
+ "qPred": "Qui a précédé %s ?",
+ "qGroupe": "À quelle dynastie ou période appartient %s ?",
+ "qSurnom": "Quel empereur est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux empereurs est arrivé au pouvoir en premier ?",
+ "items": [
+  {
+   "n": "Auguste",
+   "d": -27,
+   "f": 14,
+   "g": "Julio-Claudiens",
+   "s": "",
+   "fa": [
+    "Premier empereur romain, après sa victoire d'Actium (31 av. J.-C.).",
+    "Il est le fils adoptif de Jules César.",
+    "Le mois d'août porte son nom."
+   ]
+  },
+  {
+   "n": "Tibère",
+   "d": 14,
+   "f": 37,
+   "g": "Julio-Claudiens",
+   "s": "",
+   "fa": [
+    "Il est le fils adoptif d'Auguste.",
+    "Jésus est crucifié sous son règne."
+   ]
+  },
+  {
+   "n": "Caligula",
+   "d": 37,
+   "f": 41,
+   "g": "Julio-Claudiens",
+   "s": "",
+   "fa": [
+    "Son nom est un surnom qui signifie « petite botte ».",
+    "Il est assassiné par des officiers de sa garde."
+   ]
+  },
+  {
+   "n": "Claude",
+   "d": 41,
+   "f": 54,
+   "g": "Julio-Claudiens",
+   "s": "",
+   "fa": [
+    "Il est né à Lyon (Lugdunum).",
+    "Il lance la conquête de la Bretagne en 43."
+   ]
+  },
+  {
+   "n": "Néron",
+   "d": 54,
+   "f": 68,
+   "g": "Julio-Claudiens",
+   "s": "",
+   "fa": [
+    "Le grand incendie de Rome a lieu en 64 sous son règne.",
+    "Il se suicide en 68."
+   ]
+  },
+  {
+   "n": "Galba",
+   "d": 68,
+   "f": 69,
+   "g": "Année des quatre empereurs",
+   "s": "",
+   "fa": [
+    "Il est proclamé empereur après la mort de Néron et assassiné en janvier 69."
+   ]
+  },
+  {
+   "n": "Othon",
+   "d": 69,
+   "f": 69,
+   "g": "Année des quatre empereurs",
+   "s": "",
+   "fa": [
+    "Il se suicide après sa défaite contre Vitellius."
+   ]
+  },
+  {
+   "n": "Vitellius",
+   "d": 69,
+   "f": 69,
+   "g": "Année des quatre empereurs",
+   "s": "",
+   "fa": [
+    "Il règne quelques mois et est tué par les partisans de Vespasien."
+   ]
+  },
+  {
+   "n": "Vespasien",
+   "d": 69,
+   "f": 79,
+   "g": "Flaviens",
+   "s": "",
+   "fa": [
+    "Fondateur de la dynastie flavienne.",
+    "Il lance la construction du Colisée."
+   ]
+  },
+  {
+   "n": "Titus",
+   "d": 79,
+   "f": 81,
+   "g": "Flaviens",
+   "s": "",
+   "fa": [
+    "L'éruption du Vésuve détruit Pompéi en 79, au début de son règne."
+   ]
+  },
+  {
+   "n": "Domitien",
+   "d": 81,
+   "f": 96,
+   "g": "Flaviens",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 96."
+   ]
+  },
+  {
+   "n": "Nerva",
+   "d": 96,
+   "f": 98,
+   "g": "Antonins",
+   "s": "",
+   "fa": [
+    "Il est choisi par le Sénat après la mort de Domitien.",
+    "Il adopte Trajan."
+   ]
+  },
+  {
+   "n": "Trajan",
+   "d": 98,
+   "f": 117,
+   "g": "Antonins",
+   "s": "",
+   "fa": [
+    "Sous son règne, l'Empire atteint sa plus grande extension.",
+    "La colonne Trajane, à Rome, célèbre ses victoires en Dacie."
+   ]
+  },
+  {
+   "n": "Hadrien",
+   "d": 117,
+   "f": 138,
+   "g": "Antonins",
+   "s": "",
+   "fa": [
+    "Il fait construire le mur d'Hadrien, en Bretagne.",
+    "Il fait reconstruire le Panthéon de Rome."
+   ]
+  },
+  {
+   "n": "Antonin",
+   "d": 138,
+   "f": 161,
+   "g": "Antonins",
+   "s": "le Pieux",
+   "fa": [
+    "Son règne est resté dans les mémoires comme une période de paix."
+   ]
+  },
+  {
+   "n": "Marc Aurèle",
+   "d": 161,
+   "f": 180,
+   "g": "Antonins",
+   "s": "l'Empereur philosophe",
+   "fa": [
+    "Il est l'auteur des « Pensées pour moi-même », rédigées en grec."
+   ]
+  },
+  {
+   "n": "Commode",
+   "d": 180,
+   "f": 192,
+   "g": "Antonins",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 192.",
+    "Il aimait se produire dans l'arène."
+   ]
+  },
+  {
+   "n": "Septime Sévère",
+   "d": 193,
+   "f": 211,
+   "g": "Sévères",
+   "s": "",
+   "fa": [
+    "Il est né en Afrique, à Leptis Magna.",
+    "Il meurt à York, en Bretagne."
+   ]
+  },
+  {
+   "n": "Caracalla",
+   "d": 211,
+   "f": 217,
+   "g": "Sévères",
+   "s": "",
+   "fa": [
+    "L'édit de Caracalla (212) accorde la citoyenneté romaine à tous les hommes libres de l'Empire.",
+    "Les thermes de Caracalla, à Rome, portent son nom."
+   ]
+  },
+  {
+   "n": "Élagabal",
+   "d": 218,
+   "f": 222,
+   "g": "Sévères",
+   "s": "",
+   "fa": [
+    "Il est prêtre du dieu solaire d'Émèse avant de devenir empereur."
+   ]
+  },
+  {
+   "n": "Sévère Alexandre",
+   "d": 222,
+   "f": 235,
+   "g": "Sévères",
+   "s": "",
+   "fa": [
+    "Il est assassiné par ses propres troupes en 235."
+   ]
+  },
+  {
+   "n": "Maximin le Thrace",
+   "d": 235,
+   "f": 238,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il est le premier des « empereurs-soldats »."
+   ]
+  },
+  {
+   "n": "Gordien III",
+   "d": 238,
+   "f": 244,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il devient empereur à 13 ans."
+   ]
+  },
+  {
+   "n": "Philippe l'Arabe",
+   "d": 244,
+   "f": 249,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il célèbre le millénaire de Rome en 248."
+   ]
+  },
+  {
+   "n": "Dèce",
+   "d": 249,
+   "f": 251,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il lance une persécution des chrétiens.",
+    "Il meurt face aux Goths en 251."
+   ]
+  },
+  {
+   "n": "Valérien",
+   "d": 253,
+   "f": 260,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il est capturé par les Perses en 260."
+   ]
+  },
+  {
+   "n": "Gallien",
+   "d": 253,
+   "f": 268,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il règne pendant la crise du IIIe siècle.",
+    "Il a été co-empereur avec son père Valérien."
+   ]
+  },
+  {
+   "n": "Aurélien",
+   "d": 270,
+   "f": 275,
+   "g": "Crise du IIIe siècle",
+   "s": "le Restaurateur du monde",
+   "fa": [
+    "Il fait construire l'enceinte de Rome qui porte son nom.",
+    "Il met fin à l'empire de Palmyre."
+   ]
+  },
+  {
+   "n": "Probus",
+   "d": 276,
+   "f": 282,
+   "g": "Crise du IIIe siècle",
+   "s": "",
+   "fa": [
+    "Il est assassiné par ses soldats en 282."
+   ]
+  },
+  {
+   "n": "Dioclétien",
+   "d": 284,
+   "f": 305,
+   "g": "Tétrarchie",
+   "s": "",
+   "fa": [
+    "Il met en place la Tétrarchie, gouvernement à quatre.",
+    "Il abdique en 305."
+   ]
+  },
+  {
+   "n": "Constantin Ier",
+   "d": 306,
+   "f": 337,
+   "g": "Constantiniens",
+   "s": "le Grand",
+   "fa": [
+    "L'édit de Milan (313) accorde la liberté de culte aux chrétiens.",
+    "Il fonde Constantinople en 330."
+   ]
+  },
+  {
+   "n": "Constance II",
+   "d": 337,
+   "f": 361,
+   "g": "Constantiniens",
+   "s": "",
+   "fa": [
+    "Il est le fils de Constantin Ier."
+   ]
+  },
+  {
+   "n": "Julien",
+   "d": 361,
+   "f": 363,
+   "g": "Constantiniens",
+   "s": "l'Apostat",
+   "fa": [
+    "Il tente de restaurer le paganisme."
+   ]
+  },
+  {
+   "n": "Valentinien Ier",
+   "d": 364,
+   "f": 375,
+   "g": "Valentiniens",
+   "s": "",
+   "fa": [
+    "Il partage l'Empire avec son frère Valens."
+   ]
+  },
+  {
+   "n": "Théodose Ier",
+   "d": 379,
+   "f": 395,
+   "g": "Théodosiens",
+   "s": "le Grand",
+   "fa": [
+    "Il fait du christianisme la religion officielle de l'Empire en 380.",
+    "Il est le dernier empereur à avoir régné sur tout l'Empire."
+   ]
+  },
+  {
+   "n": "Honorius",
+   "d": 395,
+   "f": 423,
+   "g": "Théodosiens",
+   "s": "",
+   "fa": [
+    "Rome est prise par Alaric en 410 sous son règne."
+   ]
+  },
+  {
+   "n": "Valentinien III",
+   "d": 425,
+   "f": 455,
+   "g": "Théodosiens",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 455."
+   ]
+  },
+  {
+   "n": "Romulus Augustule",
+   "d": 475,
+   "f": 476,
+   "g": "Fin de l'Empire d'Occident",
+   "s": "",
+   "fa": [
+    "Il est déposé par Odoacre en 476, date traditionnelle de la fin de l'Empire romain d'Occident."
+   ]
+  }
+ ]
+}

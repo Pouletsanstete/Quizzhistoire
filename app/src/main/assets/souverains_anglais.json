@@ -257,7 +257,8 @@
    "s": "Marie la Sanglante|Bloody Mary",
    "fa": [
     "Elle rétablit le catholicisme et fait brûler de nombreux protestants."
-   ]
+   ],
+   "x": "F"
   },
   {
    "n": "Élisabeth Ire",
@@ -268,7 +269,8 @@
    "fa": [
     "Elle fait battre l'Invincible Armada espagnole en 1588.",
     "Elle fait exécuter Marie Stuart en 1587."
-   ]
+   ],
+   "x": "F"
   },
   {
    "n": "Jacques Ier",
@@ -320,7 +322,8 @@
    "s": "",
    "fa": [
     "Elle règne conjointement avec son mari Guillaume III."
-   ]
+   ],
+   "x": "F"
   },
   {
    "n": "Guillaume III",
@@ -342,7 +345,8 @@
    "fa": [
     "Dernière souveraine de la maison Stuart.",
     "L'Acte d'Union de 1707 crée le royaume de Grande-Bretagne sous son règne."
-   ]
+   ],
+   "x": "F"
   },
   {
    "n": "Georges Ier",
@@ -406,7 +410,8 @@
    "fa": [
     "Elle a le plus long règne du XIXe siècle : plus de 63 ans.",
     "Elle est proclamée impératrice des Indes en 1876."
-   ]
+   ],
+   "x": "F"
   },
   {
    "n": "Édouard VII",
@@ -459,7 +464,8 @@
    "fa": [
     "Elle règne 70 ans : c'est le plus long règne de l'histoire britannique.",
     "Elle est couronnée en 1953."
-   ]
+   ],
+   "x": "F"
   },
   {
    "n": "Charles III",

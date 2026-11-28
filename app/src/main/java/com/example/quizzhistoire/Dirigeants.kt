@@ -12,20 +12,26 @@ import java.util.Locale
 
 const val ANNEE_COURANTE = 2026
 
+/** Année lisible : les années négatives sont avant Jésus-Christ. */
+fun anneeTxt(a: Int): String = if (a < 0) "${-a} av. J.-C." else a.toString()
+
 data class Dirigeant(
     val nom: String,
     val debut: Int,
     val fin: Int?,                 // null = toujours en fonction
     val groupe: String,
     val surnoms: List<String>,     // le premier est affiché, les autres sont acceptés
+    val feminin: Boolean,
     val notes: List<String>
 ) {
     val finEff: Int get() = fin ?: ANNEE_COURANTE
 
     val periode: String
         get() = when {
-            fin == null -> "depuis $debut"
-            fin == debut -> "$debut"
+            fin == null -> "depuis ${anneeTxt(debut)}"
+            fin == debut -> anneeTxt(debut)
+            debut < 0 && fin < 0 -> "${-debut}-${-fin} av. J.-C."
+            debut < 0 -> "${anneeTxt(debut)} - $fin"
             else -> "$debut-$fin"
         }
 }
@@ -42,6 +48,8 @@ data class Serie(
     val qGroupe: String,            // « À quelle dynastie appartient %s ? »
     val qSurnom: String,            // « Quel roi est surnommé « %s » ? »
     val qOrdre: String,
+    val bandeau: Boolean,           // false : le groupe n'est pas une période (pas de bandeau sur la frise)
+    val complet: Boolean,           // false : liste partielle (pas de questions successeur/prédécesseur)
     val items: List<Dirigeant>
 ) {
     val groupes: List<String> get() = items.map { it.groupe }.distinct()
@@ -62,6 +70,7 @@ fun chargerSerie(ctx: Context, fichier: String): Serie {
             fin = if (e.has("f") && !e.isNull("f")) e.getInt("f") else null,
             groupe = e.getString("g"),
             surnoms = e.optString("s", "").split("|").map { it.trim() }.filter { it.isNotEmpty() },
+            feminin = e.optString("x", "") == "F",
             notes = e.optJSONArray("fa").textes()
         )
     }
@@ -77,6 +86,8 @@ fun chargerSerie(ctx: Context, fichier: String): Serie {
         qGroupe = o.optString("qGroupe", "À quel groupe appartient %s ?"),
         qSurnom = o.optString("qSurnom", "Qui est surnommé « %s » ?"),
         qOrdre = o.optString("qOrdre", "Lequel est arrivé en premier ?"),
+        bandeau = o.optBoolean("bandeau", true),
+        complet = o.optBoolean("complet", true),
         items = items
     )
 }
@@ -133,7 +144,7 @@ fun correspondA(reponse: String, attendu: String): Boolean =
     correspond(sansArticle(reponse), sansArticle(attendu))
 
 fun anneeJuste(reponse: String, valeur: Int): Boolean =
-    reponse.filter { it.isDigit() }.toIntOrNull() == valeur
+    reponse.filter { it.isDigit() }.toIntOrNull() == kotlin.math.abs(valeur)
 
 /** Surnom : un des surnoms acceptés, article facultatif. */
 fun surnomJuste(reponse: String, d: Dirigeant): Boolean =
@@ -173,10 +184,17 @@ data class QH(
     val bonne: String = ""
 )
 
-private fun distracteurs(s: Serie, exclus: Set<Int>, centre: Int, k: Int): List<Int> {
-    val proches = s.items.indices.filter { it !in exclus && kotlin.math.abs(it - centre) <= 6 }.shuffled()
-    val autres = s.items.indices.filter { it !in exclus && it !in proches }.shuffled()
-    return (proches + autres).take(k)
+/**
+ * Propositions erronées : de préférence proches dans le temps ; si `memeGenre` est vrai,
+ * de préférence du même genre que le dirigeant `centre` (un surnom masculin n'a pas à être proposé à une reine).
+ */
+private fun distracteurs(s: Serie, exclus: Set<Int>, centre: Int, k: Int, memeGenre: Boolean = false): List<Int> {
+    val candidats = s.items.indices.filter { it !in exclus }
+    val genre = candidats.filter { !memeGenre || s.items[it].feminin == s.items[centre].feminin }
+    val autresGenres = candidats.filter { it !in genre }
+    val proches = genre.filter { kotlin.math.abs(it - centre) <= 6 }.shuffled()
+    val loin = genre.filter { it !in proches }.shuffled()
+    return (proches + loin + autresGenres.shuffled()).take(k)
 }
 
 internal fun surnomUnique(s: Serie, d: Dirigeant): Boolean {
@@ -235,7 +253,7 @@ private fun creerQuestion(s: Serie, mode: ModeH): QH? {
             val possibles = s.items.indices.filter { surnomUnique(s, s.items[it]) }
             if (possibles.isEmpty()) return null
             val i = possibles.random()
-            val autres = distracteurs(s, setOf(i), i, 3)
+            val autres = distracteurs(s, setOf(i), i, 3, memeGenre = true)
             QH(mode, i, 0, (autres + i).shuffled().map { s.items[it].nom }, s.items[i].nom)
         }
     }
@@ -246,6 +264,7 @@ fun modesDisponibles(s: Serie): List<ModeH> = ModeH.entries.filter { m ->
     when (m) {
         ModeH.GROUPE -> s.groupes.size >= 2
         ModeH.SURNOM -> s.items.any { surnomUnique(s, it) }
+        ModeH.SUCCESSEUR, ModeH.PREDECESSEUR -> s.complet
         else -> true
     }
 }
@@ -268,7 +287,7 @@ fun genererQuestionsH(s: Serie, nb: Int, modes: List<ModeH>): List<QH> {
 fun enonce(s: Serie, q: QH): String {
     val d = s.items[q.idx]
     return when (q.mode) {
-        ModeH.ANNEE -> s.qAnnee.format(q.annee)
+        ModeH.ANNEE -> s.qAnnee.replace("%d", anneeTxt(q.annee))
         ModeH.GROUPE -> s.qGroupe.format(d.nom)
         ModeH.SUCCESSEUR -> s.qSucc.format(d.nom)
         ModeH.PREDECESSEUR -> s.qPred.format(d.nom)
