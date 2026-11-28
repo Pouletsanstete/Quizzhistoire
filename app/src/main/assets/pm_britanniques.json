@@ -1,0 +1,340 @@
+{
+ "id": "pm_britanniques",
+ "titre": "Premiers ministres britanniques (depuis 1895)",
+ "groupeLabel": "Parti",
+ "debutLabel": "Début du mandat (année)",
+ "finLabel": "Fin du mandat (année)",
+ "qAnnee": "Qui était Premier ministre du Royaume-Uni en %d ?",
+ "qSucc": "Qui a succédé à %s au 10 Downing Street ?",
+ "qPred": "Qui a précédé %s au 10 Downing Street ?",
+ "qGroupe": "De quel parti est issu %s ?",
+ "qSurnom": "Quel Premier ministre est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux Premiers ministres est arrivé au pouvoir en premier ?",
+ "items": [
+  {
+   "n": "Lord Salisbury",
+   "d": 1895,
+   "f": 1902,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il est le dernier Premier ministre à avoir siégé à la Chambre des lords."
+   ]
+  },
+  {
+   "n": "Arthur Balfour",
+   "d": 1902,
+   "f": 1905,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il est l'auteur de la déclaration de 1917 sur un foyer national juif, comme ministre des Affaires étrangères."
+   ]
+  },
+  {
+   "n": "Henry Campbell-Bannerman",
+   "d": 1905,
+   "f": 1908,
+   "g": "Libéral",
+   "s": "",
+   "fa": [
+    "Il est le premier à porter officiellement le titre de Premier ministre."
+   ]
+  },
+  {
+   "n": "Herbert Asquith",
+   "d": 1908,
+   "f": 1916,
+   "g": "Libéral",
+   "s": "",
+   "fa": [
+    "Il est Premier ministre au début de la Première Guerre mondiale."
+   ]
+  },
+  {
+   "n": "David Lloyd George",
+   "d": 1916,
+   "f": 1922,
+   "g": "Libéral",
+   "s": "le Sorcier gallois",
+   "fa": [
+    "Il dirige le gouvernement jusqu'à la fin de la guerre.",
+    "Il est le seul Premier ministre dont la langue maternelle est le gallois."
+   ]
+  },
+  {
+   "n": "Bonar Law",
+   "d": 1922,
+   "f": 1923,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il démissionne pour raison de santé en 1923, après quelques mois."
+   ]
+  },
+  {
+   "n": "Stanley Baldwin (1923-1924)",
+   "d": 1923,
+   "f": 1924,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il est Premier ministre à trois reprises."
+   ]
+  },
+  {
+   "n": "Ramsay MacDonald (1924)",
+   "d": 1924,
+   "f": 1924,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il est le premier Premier ministre travailliste."
+   ]
+  },
+  {
+   "n": "Stanley Baldwin (1924-1929)",
+   "d": 1924,
+   "f": 1929,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "La grève générale de 1926 a lieu pendant son mandat."
+   ]
+  },
+  {
+   "n": "Ramsay MacDonald (1929-1935)",
+   "d": 1929,
+   "f": 1935,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il dirige un gouvernement d'union nationale à partir de 1931."
+   ]
+  },
+  {
+   "n": "Stanley Baldwin (1935-1937)",
+   "d": 1935,
+   "f": 1937,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il est Premier ministre lors de l'abdication d'Édouard VIII en 1936."
+   ]
+  },
+  {
+   "n": "Neville Chamberlain",
+   "d": 1937,
+   "f": 1940,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il signe les accords de Munich en 1938.",
+    "Il déclare la guerre à l'Allemagne en 1939."
+   ]
+  },
+  {
+   "n": "Winston Churchill (1940-1945)",
+   "d": 1940,
+   "f": 1945,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il dirige le pays pendant la Seconde Guerre mondiale.",
+    "Il reçoit le prix Nobel de littérature en 1953."
+   ]
+  },
+  {
+   "n": "Clement Attlee",
+   "d": 1945,
+   "f": 1951,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il crée le service national de santé (NHS) en 1948."
+   ]
+  },
+  {
+   "n": "Winston Churchill (1951-1955)",
+   "d": 1951,
+   "f": 1955,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "C'est son second mandat de Premier ministre."
+   ]
+  },
+  {
+   "n": "Anthony Eden",
+   "d": 1955,
+   "f": 1957,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il démissionne après la crise de Suez (1956)."
+   ]
+  },
+  {
+   "n": "Harold Macmillan",
+   "d": 1957,
+   "f": 1963,
+   "g": "Conservateur",
+   "s": "Supermac",
+   "fa": [
+    "Il prononce le discours du « vent du changement » en 1960."
+   ]
+  },
+  {
+   "n": "Alec Douglas-Home",
+   "d": 1963,
+   "f": 1964,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il renonce à son titre de comte pour pouvoir siéger aux Communes."
+   ]
+  },
+  {
+   "n": "Harold Wilson (1964-1970)",
+   "d": 1964,
+   "f": 1970,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il est Premier ministre travailliste deux fois."
+   ]
+  },
+  {
+   "n": "Edward Heath",
+   "d": 1970,
+   "f": 1974,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Le Royaume-Uni entre dans la Communauté économique européenne en 1973."
+   ]
+  },
+  {
+   "n": "Harold Wilson (1974-1976)",
+   "d": 1974,
+   "f": 1976,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il organise le référendum de 1975 sur le maintien dans la CEE."
+   ]
+  },
+  {
+   "n": "James Callaghan",
+   "d": 1976,
+   "f": 1979,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "L'« hiver du mécontentement » de 1978-1979 précède sa défaite."
+   ]
+  },
+  {
+   "n": "Margaret Thatcher",
+   "d": 1979,
+   "f": 1990,
+   "g": "Conservateur",
+   "s": "la Dame de fer",
+   "fa": [
+    "Elle est la première femme Premier ministre britannique.",
+    "La guerre des Malouines a lieu en 1982."
+   ]
+  },
+  {
+   "n": "John Major",
+   "d": 1990,
+   "f": 1997,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il signe le traité de Maastricht."
+   ]
+  },
+  {
+   "n": "Tony Blair",
+   "d": 1997,
+   "f": 2007,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "L'accord du Vendredi saint (1998) sur l'Irlande du Nord est signé sous son mandat.",
+    "Il engage son pays dans la guerre d'Irak en 2003."
+   ]
+  },
+  {
+   "n": "Gordon Brown",
+   "d": 2007,
+   "f": 2010,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il gère la crise financière de 2008."
+   ]
+  },
+  {
+   "n": "David Cameron",
+   "d": 2010,
+   "f": 2016,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il organise le référendum sur le Brexit en 2016."
+   ]
+  },
+  {
+   "n": "Theresa May",
+   "d": 2016,
+   "f": 2019,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Elle négocie l'accord de retrait de l'Union européenne."
+   ]
+  },
+  {
+   "n": "Boris Johnson",
+   "d": 2019,
+   "f": 2022,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Le Brexit devient effectif en 2020 sous son mandat.",
+    "La pandémie de Covid-19 a lieu pendant son mandat."
+   ]
+  },
+  {
+   "n": "Liz Truss",
+   "d": 2022,
+   "f": 2022,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Son mandat de 49 jours est le plus court de l'histoire britannique."
+   ]
+  },
+  {
+   "n": "Rishi Sunak",
+   "d": 2022,
+   "f": 2024,
+   "g": "Conservateur",
+   "s": "",
+   "fa": [
+    "Il est le premier Premier ministre d'origine indienne."
+   ]
+  },
+  {
+   "n": "Keir Starmer",
+   "d": 2024,
+   "g": "Travailliste",
+   "s": "",
+   "fa": [
+    "Il remporte les élections de juillet 2024 pour les travaillistes."
+   ]
+  }
+ ]
+}
