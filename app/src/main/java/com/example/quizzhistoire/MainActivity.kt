@@ -23,7 +23,12 @@ import androidx.compose.ui.unit.sp
 data class Categorie(val id: String, val titre: String, val fichier: String, val dispo: Boolean)
 
 val CATEGORIES = listOf(
-    Categorie("rois", "Rois de France", "rois.json", true)
+    Categorie("rois", "Rois de France", "rois.json", true),
+    Categorie("republique3", "3e République", "republique3.json", true),
+    Categorie("republique4", "4e République", "republique4.json", true),
+    Categorie("republique5", "5e République", "republique5.json", true),
+    Categorie("souverains_anglais", "Souverains anglais", "souverains_anglais.json", true),
+    Categorie("presidents_us", "Présidents américains", "presidents_us.json", true)
 )
 
 enum class Ecran { MENU, LISTE_QUIZ, QUIZ, FICHES_CHOIX, FICHES }

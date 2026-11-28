@@ -1,0 +1,108 @@
+{
+ "id": "republique5",
+ "titre": "5e République (présidents)",
+ "groupeLabel": "Famille politique",
+ "debutLabel": "Début du mandat (année)",
+ "finLabel": "Fin du mandat (année)",
+ "qAnnee": "Qui était président de la République en %d ?",
+ "qSucc": "Qui a succédé à %s à l'Élysée ?",
+ "qPred": "Qui a précédé %s à l'Élysée ?",
+ "qGroupe": "De quelle famille politique est issu %s ?",
+ "qSurnom": "Quel président est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux présidents est entré en fonction en premier ?",
+ "items": [
+  {
+   "n": "Charles de Gaulle",
+   "d": 1959,
+   "f": 1969,
+   "g": "Gaulliste",
+   "s": "le Général",
+   "fa": [
+    "Il fonde la 5e République en 1958 et fait adopter la Constitution par référendum.",
+    "En 1962, un référendum instaure l'élection du président au suffrage universel direct.",
+    "Il démissionne en 1969 après l'échec du référendum sur la régionalisation et la réforme du Sénat."
+   ]
+  },
+  {
+   "n": "Georges Pompidou",
+   "d": 1969,
+   "f": 1974,
+   "g": "Gaulliste",
+   "s": "",
+   "fa": [
+    "Ancien Premier ministre de de Gaulle (1962-1968).",
+    "Il meurt en fonction en avril 1974.",
+    "Le centre d'art de Beaubourg à Paris porte son nom."
+   ]
+  },
+  {
+   "n": "Valéry Giscard d'Estaing",
+   "d": 1974,
+   "f": 1981,
+   "g": "Centre-droit libéral",
+   "s": "VGE",
+   "fa": [
+    "Il est élu en 1974, à 48 ans.",
+    "La majorité civile est abaissée à 18 ans sous son mandat.",
+    "Il perd l'élection de 1981 face à François Mitterrand."
+   ]
+  },
+  {
+   "n": "François Mitterrand",
+   "d": 1981,
+   "f": 1995,
+   "g": "Socialiste",
+   "s": "",
+   "fa": [
+    "Premier président de gauche de la 5e République.",
+    "Il fait abolir la peine de mort en 1981 avec le garde des Sceaux Robert Badinter.",
+    "Il cohabite avec la droite de 1986 à 1988 puis de 1993 à 1995."
+   ]
+  },
+  {
+   "n": "Jacques Chirac",
+   "d": 1995,
+   "f": 2007,
+   "g": "Gaulliste",
+   "s": "",
+   "fa": [
+    "Il est maire de Paris de 1977 à 1995.",
+    "Le mandat présidentiel passe de sept à cinq ans (quinquennat) sous sa présidence.",
+    "En 2003, la France refuse de participer à la guerre en Irak."
+   ]
+  },
+  {
+   "n": "Nicolas Sarkozy",
+   "d": 2007,
+   "f": 2012,
+   "g": "Droite (UMP)",
+   "s": "",
+   "fa": [
+    "Il est ministre de l'Intérieur sous Jacques Chirac avant son élection.",
+    "Il fait adopter la révision constitutionnelle de 2008."
+   ]
+  },
+  {
+   "n": "François Hollande",
+   "d": 2012,
+   "f": 2017,
+   "g": "Socialiste",
+   "s": "",
+   "fa": [
+    "Il fait adopter la loi sur le mariage pour tous en 2013.",
+    "Les attentats de novembre 2015 ont lieu pendant son mandat.",
+    "Il renonce à se représenter en 2016."
+   ]
+  },
+  {
+   "n": "Emmanuel Macron",
+   "d": 2017,
+   "g": "Centriste",
+   "s": "",
+   "fa": [
+    "Il est élu en 2017, à 39 ans, plus jeune président de l'histoire de France.",
+    "Il est réélu en 2022 face à Marine Le Pen."
+   ]
+  }
+ ]
+}
