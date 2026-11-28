@@ -30,7 +30,7 @@ fun QuizSerie(categorie: Categorie, onRetour: () -> Unit) {
     val serie = remember(categorie) { SeriesCache.obtenir(ctx, categorie.fichier) }
     var phase by remember { mutableStateOf(0) }
     var nbQuestions by remember { mutableStateOf(20f) }
-    var modes by remember { mutableStateOf(ModeH.entries.toList()) }
+    var modes by remember(serie) { mutableStateOf(modesDisponibles(serie)) }
     var questions by remember { mutableStateOf(listOf<QH>()) }
     var index by remember { mutableStateOf(0) }
     var reponses by remember { mutableStateOf(listOf<Boolean>()) }
@@ -140,7 +140,7 @@ fun EcranParamsH(
         }
         Spacer(Modifier.height(16.dp))
         Text("Types de questions", fontSize = 18.sp, fontWeight = FontWeight.Bold)
-        ModeH.entries.forEach { mode ->
+        modesDisponibles(serie).forEach { mode ->
             val actif = mode in modes
             Card(
                 Modifier
@@ -288,6 +288,12 @@ fun EcranQuestionH(
         }
 
         Spacer(Modifier.height(10.dp))
+        if (valide) {
+            // où se situe la bonne réponse dans l'histoire
+            val ib = if (q.mode == ModeH.FICHE) q.idx else serie.items.indexOfFirst { it.nom == q.bonne }.coerceAtLeast(0)
+            Frise(serie, ib)
+            Spacer(Modifier.height(6.dp))
+        }
         if (!valide) {
             val pret = if (q.mode == ModeH.FICHE) champs.all { (saisies[it] ?: "").isNotBlank() } else choisi != null
             Button(

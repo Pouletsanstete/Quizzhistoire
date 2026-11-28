@@ -1,0 +1,510 @@
+{
+ "id": "presidents_us",
+ "titre": "Présidents américains",
+ "groupeLabel": "Parti",
+ "debutLabel": "Début du mandat (année)",
+ "finLabel": "Fin du mandat (année)",
+ "qAnnee": "Qui était président des États-Unis en %d ?",
+ "qSucc": "Qui a succédé à %s à la Maison-Blanche ?",
+ "qPred": "Qui a précédé %s à la Maison-Blanche ?",
+ "qGroupe": "De quel parti est issu %s ?",
+ "qSurnom": "Quel président est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux présidents est entré en fonction en premier ?",
+ "items": [
+  {
+   "n": "George Washington",
+   "d": 1789,
+   "f": 1797,
+   "g": "Sans étiquette",
+   "s": "le Père de la nation",
+   "fa": [
+    "Premier président des États-Unis.",
+    "Il refuse un troisième mandat."
+   ]
+  },
+  {
+   "n": "John Adams",
+   "d": 1797,
+   "f": 1801,
+   "g": "Fédéraliste",
+   "s": "",
+   "fa": [
+    "Il est le deuxième président et le premier à habiter la Maison-Blanche."
+   ]
+  },
+  {
+   "n": "Thomas Jefferson",
+   "d": 1801,
+   "f": 1809,
+   "g": "Démocrate-républicain",
+   "s": "",
+   "fa": [
+    "Il est le principal rédacteur de la Déclaration d'indépendance.",
+    "Il achète la Louisiane à la France en 1803."
+   ]
+  },
+  {
+   "n": "James Madison",
+   "d": 1809,
+   "f": 1817,
+   "g": "Démocrate-républicain",
+   "s": "",
+   "fa": [
+    "Il est surnommé le père de la Constitution.",
+    "La guerre de 1812 a lieu sous son mandat."
+   ]
+  },
+  {
+   "n": "James Monroe",
+   "d": 1817,
+   "f": 1825,
+   "g": "Démocrate-républicain",
+   "s": "",
+   "fa": [
+    "Il donne son nom à la doctrine Monroe (1823)."
+   ]
+  },
+  {
+   "n": "John Quincy Adams",
+   "d": 1825,
+   "f": 1829,
+   "g": "Démocrate-républicain",
+   "s": "",
+   "fa": [
+    "Il est le fils de John Adams."
+   ]
+  },
+  {
+   "n": "Andrew Jackson",
+   "d": 1829,
+   "f": 1837,
+   "g": "Démocrate",
+   "s": "Old Hickory",
+   "fa": [
+    "Il est le héros de la bataille de La Nouvelle-Orléans (1815).",
+    "Il fait signer la loi de déplacement des Indiens (Indian Removal Act)."
+   ]
+  },
+  {
+   "n": "Martin Van Buren",
+   "d": 1837,
+   "f": 1841,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le premier président né citoyen des États-Unis."
+   ]
+  },
+  {
+   "n": "William Henry Harrison",
+   "d": 1841,
+   "f": 1841,
+   "g": "Whig",
+   "s": "",
+   "fa": [
+    "Il meurt un mois après son investiture : c'est le mandat le plus court."
+   ]
+  },
+  {
+   "n": "John Tyler",
+   "d": 1841,
+   "f": 1845,
+   "g": "Whig",
+   "s": "",
+   "fa": [
+    "Il est le premier vice-président à succéder à un président mort en fonction."
+   ]
+  },
+  {
+   "n": "James K. Polk",
+   "d": 1845,
+   "f": 1849,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "La guerre contre le Mexique (1846-1848) permet aux États-Unis de gagner une grande partie de l'Ouest."
+   ]
+  },
+  {
+   "n": "Zachary Taylor",
+   "d": 1849,
+   "f": 1850,
+   "g": "Whig",
+   "s": "",
+   "fa": [
+    "Il est général avant de devenir président et meurt en fonction en 1850."
+   ]
+  },
+  {
+   "n": "Millard Fillmore",
+   "d": 1850,
+   "f": 1853,
+   "g": "Whig",
+   "s": "",
+   "fa": [
+    "Il succède à Zachary Taylor, mort en fonction."
+   ]
+  },
+  {
+   "n": "Franklin Pierce",
+   "d": 1853,
+   "f": 1857,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il signe l'acte Kansas-Nebraska en 1854."
+   ]
+  },
+  {
+   "n": "James Buchanan",
+   "d": 1857,
+   "f": 1861,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le dernier président avant la guerre de Sécession.",
+    "Il est le seul président resté célibataire."
+   ]
+  },
+  {
+   "n": "Abraham Lincoln",
+   "d": 1861,
+   "f": 1865,
+   "g": "Républicain",
+   "s": "Honest Abe",
+   "fa": [
+    "Il est le premier président républicain.",
+    "Il émet la Proclamation d'émancipation en 1863.",
+    "Il est assassiné par John Wilkes Booth en 1865."
+   ]
+  },
+  {
+   "n": "Andrew Johnson",
+   "d": 1865,
+   "f": 1869,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il succède à Lincoln.",
+    "Il est le premier président visé par une procédure d'impeachment."
+   ]
+  },
+  {
+   "n": "Ulysses S. Grant",
+   "d": 1869,
+   "f": 1877,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est le général victorieux de la guerre de Sécession."
+   ]
+  },
+  {
+   "n": "Rutherford B. Hayes",
+   "d": 1877,
+   "f": 1881,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est élu à l'issue de l'élection très contestée de 1876."
+   ]
+  },
+  {
+   "n": "James A. Garfield",
+   "d": 1881,
+   "f": 1881,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 1881, quelques mois après son investiture."
+   ]
+  },
+  {
+   "n": "Chester A. Arthur",
+   "d": 1881,
+   "f": 1885,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il devient président après l'assassinat de Garfield."
+   ]
+  },
+  {
+   "n": "Grover Cleveland (1er mandat)",
+   "d": 1885,
+   "f": 1889,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le seul président à avoir effectué deux mandats non consécutifs."
+   ]
+  },
+  {
+   "n": "Benjamin Harrison",
+   "d": 1889,
+   "f": 1893,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est le petit-fils de William Henry Harrison."
+   ]
+  },
+  {
+   "n": "Grover Cleveland (2e mandat)",
+   "d": 1893,
+   "f": 1897,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le 22e et le 24e président des États-Unis."
+   ]
+  },
+  {
+   "n": "William McKinley",
+   "d": 1897,
+   "f": 1901,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 1901.",
+    "La guerre hispano-américaine a lieu sous son mandat."
+   ]
+  },
+  {
+   "n": "Theodore Roosevelt",
+   "d": 1901,
+   "f": 1909,
+   "g": "Républicain",
+   "s": "Teddy",
+   "fa": [
+    "Il reçoit le prix Nobel de la paix en 1906.",
+    "Il lance la construction du canal de Panama."
+   ]
+  },
+  {
+   "n": "William Howard Taft",
+   "d": 1909,
+   "f": 1913,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il devient plus tard président de la Cour suprême."
+   ]
+  },
+  {
+   "n": "Woodrow Wilson",
+   "d": 1913,
+   "f": 1921,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est président pendant la Première Guerre mondiale.",
+    "Il propose les Quatorze points et la Société des Nations."
+   ]
+  },
+  {
+   "n": "Warren G. Harding",
+   "d": 1921,
+   "f": 1923,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il meurt en fonction en 1923."
+   ]
+  },
+  {
+   "n": "Calvin Coolidge",
+   "d": 1923,
+   "f": 1929,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il succède à Harding à sa mort.",
+    "Il préside pendant les « années folles »."
+   ]
+  },
+  {
+   "n": "Herbert Hoover",
+   "d": 1929,
+   "f": 1933,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Le krach de 1929 a lieu au début de son mandat."
+   ]
+  },
+  {
+   "n": "Franklin D. Roosevelt",
+   "d": 1933,
+   "f": 1945,
+   "g": "Démocrate",
+   "s": "FDR",
+   "fa": [
+    "Il est élu quatre fois.",
+    "Il lance le New Deal.",
+    "Il meurt en fonction en 1945."
+   ]
+  },
+  {
+   "n": "Harry S. Truman",
+   "d": 1945,
+   "f": 1953,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il ordonne les bombardements atomiques sur Hiroshima et Nagasaki.",
+    "Il est en fonction au début de la guerre froide."
+   ]
+  },
+  {
+   "n": "Dwight D. Eisenhower",
+   "d": 1953,
+   "f": 1961,
+   "g": "Républicain",
+   "s": "Ike",
+   "fa": [
+    "Il commande les forces alliées en Europe pendant la Seconde Guerre mondiale.",
+    "Il met fin à la guerre de Corée."
+   ]
+  },
+  {
+   "n": "John F. Kennedy",
+   "d": 1961,
+   "f": 1963,
+   "g": "Démocrate",
+   "s": "JFK",
+   "fa": [
+    "Il est assassiné à Dallas en novembre 1963.",
+    "La crise des missiles de Cuba a lieu en 1962."
+   ]
+  },
+  {
+   "n": "Lyndon B. Johnson",
+   "d": 1963,
+   "f": 1969,
+   "g": "Démocrate",
+   "s": "LBJ",
+   "fa": [
+    "Il succède à Kennedy.",
+    "Il signe le Civil Rights Act en 1964."
+   ]
+  },
+  {
+   "n": "Richard Nixon",
+   "d": 1969,
+   "f": 1974,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il démissionne en 1974 après le scandale du Watergate.",
+    "Il est le seul président à avoir démissionné."
+   ]
+  },
+  {
+   "n": "Gerald Ford",
+   "d": 1974,
+   "f": 1977,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il succède à Nixon sans avoir été élu ni président ni vice-président."
+   ]
+  },
+  {
+   "n": "Jimmy Carter",
+   "d": 1977,
+   "f": 1981,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il signe les accords de Camp David (1978).",
+    "Il reçoit le prix Nobel de la paix en 2002."
+   ]
+  },
+  {
+   "n": "Ronald Reagan",
+   "d": 1981,
+   "f": 1989,
+   "g": "Républicain",
+   "s": "le Grand Communicateur",
+   "fa": [
+    "Il est acteur avant d'être gouverneur de Californie puis président.",
+    "Il est en fonction à la fin de la guerre froide."
+   ]
+  },
+  {
+   "n": "George H. W. Bush",
+   "d": 1989,
+   "f": 1993,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "La chute du mur de Berlin a lieu pendant son mandat.",
+    "Il mène la guerre du Golfe (1991)."
+   ]
+  },
+  {
+   "n": "Bill Clinton",
+   "d": 1993,
+   "f": 2001,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le deuxième président visé par une procédure d'impeachment."
+   ]
+  },
+  {
+   "n": "George W. Bush",
+   "d": 2001,
+   "f": 2009,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Les attentats du 11 septembre 2001 ont lieu sous son mandat.",
+    "Il lance la guerre d'Irak en 2003."
+   ]
+  },
+  {
+   "n": "Barack Obama",
+   "d": 2009,
+   "f": 2017,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le premier président afro-américain.",
+    "Il reçoit le prix Nobel de la paix en 2009."
+   ]
+  },
+  {
+   "n": "Donald Trump (1er mandat)",
+   "d": 2017,
+   "f": 2021,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est le 45e président des États-Unis."
+   ]
+  },
+  {
+   "n": "Joe Biden",
+   "d": 2021,
+   "f": 2025,
+   "g": "Démocrate",
+   "s": "",
+   "fa": [
+    "Il est le 46e président des États-Unis.",
+    "Il a été vice-président de Barack Obama."
+   ]
+  },
+  {
+   "n": "Donald Trump (2e mandat)",
+   "d": 2025,
+   "g": "Républicain",
+   "s": "",
+   "fa": [
+    "Il est le 47e président des États-Unis.",
+    "Il est le deuxième président à effectuer deux mandats non consécutifs."
+   ]
+  }
+ ]
+}

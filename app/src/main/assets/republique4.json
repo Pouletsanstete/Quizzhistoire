@@ -1,0 +1,247 @@
+{
+ "id": "republique4",
+ "titre": "4e République (présidents du Conseil)",
+ "groupeLabel": "Parti",
+ "debutLabel": "Début du gouvernement (année)",
+ "finLabel": "Fin du gouvernement (année)",
+ "qAnnee": "Qui était président du Conseil en %d ?",
+ "qSucc": "Quel gouvernement a suivi celui de %s ?",
+ "qPred": "Quel gouvernement a précédé celui de %s ?",
+ "qGroupe": "De quel parti est issu %s ?",
+ "qSurnom": "Quel président du Conseil est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux gouvernements est arrivé en premier ?",
+ "items": [
+  {
+   "n": "Félix Gouin",
+   "d": 1946,
+   "f": 1946,
+   "g": "SFIO",
+   "s": "",
+   "fa": [
+    "Il est président du Gouvernement provisoire après le départ de de Gaulle en janvier 1946."
+   ]
+  },
+  {
+   "n": "Georges Bidault (1946)",
+   "d": 1946,
+   "f": 1946,
+   "g": "MRP",
+   "s": "",
+   "fa": [
+    "Il dirige un gouvernement provisoire à la fin de 1946, après l'adoption de la Constitution."
+   ]
+  },
+  {
+   "n": "Léon Blum (1946-1947)",
+   "d": 1946,
+   "f": 1947,
+   "g": "SFIO",
+   "s": "",
+   "fa": [
+    "Il dirige un gouvernement socialiste homogène de quelques semaines."
+   ]
+  },
+  {
+   "n": "Paul Ramadier",
+   "d": 1947,
+   "f": 1947,
+   "g": "SFIO",
+   "s": "",
+   "fa": [
+    "Il écarte les ministres communistes du gouvernement en 1947."
+   ]
+  },
+  {
+   "n": "Robert Schuman",
+   "d": 1947,
+   "f": 1948,
+   "g": "MRP",
+   "s": "",
+   "fa": [
+    "Il est l'un des pères de la construction européenne (déclaration du 9 mai 1950, comme ministre des Affaires étrangères)."
+   ]
+  },
+  {
+   "n": "André Marie",
+   "d": 1948,
+   "f": 1948,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Son gouvernement ne dure que quelques semaines."
+   ]
+  },
+  {
+   "n": "Henri Queuille (1948-1949)",
+   "d": 1948,
+   "f": 1949,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Il est l'une des figures les plus durables de la 4e République."
+   ]
+  },
+  {
+   "n": "Georges Bidault (1949-1950)",
+   "d": 1949,
+   "f": 1950,
+   "g": "MRP",
+   "s": "",
+   "fa": [
+    "Il est issu de la Résistance."
+   ]
+  },
+  {
+   "n": "Henri Queuille (1950)",
+   "d": 1950,
+   "f": 1950,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Son gouvernement dure moins de deux semaines en juillet 1950."
+   ]
+  },
+  {
+   "n": "René Pleven (1950-1951)",
+   "d": 1950,
+   "f": 1951,
+   "g": "UDSR",
+   "s": "",
+   "fa": [
+    "Il est à l'origine du plan Pleven, projet d'armée européenne (CED)."
+   ]
+  },
+  {
+   "n": "Henri Queuille (1951)",
+   "d": 1951,
+   "f": 1951,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "C'est son troisième gouvernement."
+   ]
+  },
+  {
+   "n": "René Pleven (1951-1952)",
+   "d": 1951,
+   "f": 1952,
+   "g": "UDSR",
+   "s": "",
+   "fa": [
+    "C'est son deuxième gouvernement."
+   ]
+  },
+  {
+   "n": "Edgar Faure (1952)",
+   "d": 1952,
+   "f": 1952,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Il est ministre des Finances avant de diriger le gouvernement."
+   ]
+  },
+  {
+   "n": "Antoine Pinay",
+   "d": 1952,
+   "f": 1953,
+   "g": "CNIP",
+   "s": "",
+   "fa": [
+    "Il est resté célèbre pour sa politique de stabilisation, avec un emprunt qui porte son nom."
+   ]
+  },
+  {
+   "n": "René Mayer",
+   "d": 1953,
+   "f": 1953,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Son gouvernement tombe en mai 1953."
+   ]
+  },
+  {
+   "n": "Joseph Laniel",
+   "d": 1953,
+   "f": 1954,
+   "g": "CNIP",
+   "s": "",
+   "fa": [
+    "Son gouvernement subit la défaite de Diên Biên Phu en mai 1954."
+   ]
+  },
+  {
+   "n": "Pierre Mendès France",
+   "d": 1954,
+   "f": 1955,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Il met fin à la guerre d'Indochine avec les accords de Genève (1954).",
+    "Il est à l'origine de la campagne en faveur du lait à l'école."
+   ]
+  },
+  {
+   "n": "Edgar Faure (1955-1956)",
+   "d": 1955,
+   "f": 1956,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Il accorde l'autonomie interne à la Tunisie et prépare l'indépendance du Maroc."
+   ]
+  },
+  {
+   "n": "Guy Mollet",
+   "d": 1956,
+   "f": 1957,
+   "g": "SFIO",
+   "s": "",
+   "fa": [
+    "Son gouvernement lance l'expédition de Suez (1956).",
+    "Il est président du Conseil lors de la signature du traité de Rome (1957)."
+   ]
+  },
+  {
+   "n": "Maurice Bourgès-Maunoury",
+   "d": 1957,
+   "f": 1957,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Son gouvernement dure quelques mois en 1957."
+   ]
+  },
+  {
+   "n": "Félix Gaillard",
+   "d": 1957,
+   "f": 1958,
+   "g": "Radical",
+   "s": "",
+   "fa": [
+    "Il est le plus jeune président du Conseil de la 4e République."
+   ]
+  },
+  {
+   "n": "Pierre Pflimlin",
+   "d": 1958,
+   "f": 1958,
+   "g": "MRP",
+   "s": "",
+   "fa": [
+    "Il dirige le gouvernement pendant la crise du 13 mai 1958 à Alger."
+   ]
+  },
+  {
+   "n": "Charles de Gaulle",
+   "d": 1958,
+   "f": 1959,
+   "g": "Gaulliste",
+   "s": "le Général",
+   "fa": [
+    "Il est rappelé au pouvoir en juin 1958 et prépare la Constitution de la 5e République."
+   ]
+  }
+ ]
+}

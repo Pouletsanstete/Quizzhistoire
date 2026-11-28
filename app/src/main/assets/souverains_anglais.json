@@ -1,0 +1,475 @@
+{
+ "id": "souverains_anglais",
+ "titre": "Souverains anglais et britanniques",
+ "groupeLabel": "Maison",
+ "debutLabel": "Début du règne (année)",
+ "finLabel": "Fin du règne (année)",
+ "qAnnee": "Qui était roi ou reine d'Angleterre en %d ?",
+ "qSucc": "Qui a succédé à %s sur le trône ?",
+ "qPred": "Qui a précédé %s sur le trône ?",
+ "qGroupe": "De quelle maison est issu(e) %s ?",
+ "qSurnom": "Quel souverain est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux souverains est monté sur le trône en premier ?",
+ "items": [
+  {
+   "n": "Harold II",
+   "d": 1066,
+   "f": 1066,
+   "g": "Wessex",
+   "s": "",
+   "fa": [
+    "Il est tué à la bataille d'Hastings en octobre 1066.",
+    "Il a battu les Norvégiens à Stamford Bridge quelques jours plus tôt."
+   ]
+  },
+  {
+   "n": "Guillaume Ier",
+   "d": 1066,
+   "f": 1087,
+   "g": "Normandie",
+   "s": "le Conquérant|le Bâtard",
+   "fa": [
+    "Il devient roi après sa victoire à Hastings.",
+    "Il fait établir le Domesday Book, grand recensement du royaume."
+   ]
+  },
+  {
+   "n": "Guillaume II",
+   "d": 1087,
+   "f": 1100,
+   "g": "Normandie",
+   "s": "le Roux",
+   "fa": [
+    "Il meurt dans la New Forest, touché par une flèche lors d'une chasse."
+   ]
+  },
+  {
+   "n": "Henri Ier",
+   "d": 1100,
+   "f": 1135,
+   "g": "Normandie",
+   "s": "Beauclerc",
+   "fa": [
+    "Il est le plus jeune fils de Guillaume le Conquérant.",
+    "Sa fille Mathilde (l'impératrice) est son héritière, mais Étienne s'empare du trône."
+   ]
+  },
+  {
+   "n": "Étienne de Blois",
+   "d": 1135,
+   "f": 1154,
+   "g": "Blois",
+   "s": "",
+   "fa": [
+    "Son règne est marqué par la guerre civile appelée « l'Anarchie » contre Mathilde."
+   ]
+  },
+  {
+   "n": "Henri II",
+   "d": 1154,
+   "f": 1189,
+   "g": "Plantagenêt",
+   "s": "Court-Manteau",
+   "fa": [
+    "Premier roi de la maison Plantagenêt.",
+    "Il est l'époux d'Aliénor d'Aquitaine.",
+    "Il est mêlé à l'assassinat de Thomas Becket en 1170."
+   ]
+  },
+  {
+   "n": "Richard Ier",
+   "d": 1189,
+   "f": 1199,
+   "g": "Plantagenêt",
+   "s": "Cœur de Lion",
+   "fa": [
+    "Il participe à la troisième croisade.",
+    "Il est fait prisonnier en Autriche à son retour et libéré contre rançon."
+   ]
+  },
+  {
+   "n": "Jean sans Terre",
+   "d": 1199,
+   "f": 1216,
+   "g": "Plantagenêt",
+   "s": "sans Terre",
+   "fa": [
+    "Il perd la Normandie au profit de Philippe Auguste.",
+    "Il signe la Grande Charte (Magna Carta) en 1215."
+   ]
+  },
+  {
+   "n": "Henri III",
+   "d": 1216,
+   "f": 1272,
+   "g": "Plantagenêt",
+   "s": "",
+   "fa": [
+    "Il devient roi à 9 ans.",
+    "Il fait reconstruire l'abbaye de Westminster."
+   ]
+  },
+  {
+   "n": "Édouard Ier",
+   "d": 1272,
+   "f": 1307,
+   "g": "Plantagenêt",
+   "s": "Longues-Jambes",
+   "fa": [
+    "Il conquiert le pays de Galles.",
+    "Il mène des campagnes contre l'Écosse."
+   ]
+  },
+  {
+   "n": "Édouard II",
+   "d": 1307,
+   "f": 1327,
+   "g": "Plantagenêt",
+   "s": "",
+   "fa": [
+    "Il est défait par les Écossais à Bannockburn en 1314.",
+    "Il est déposé par son épouse Isabelle de France et Roger Mortimer."
+   ]
+  },
+  {
+   "n": "Édouard III",
+   "d": 1327,
+   "f": 1377,
+   "g": "Plantagenêt",
+   "s": "",
+   "fa": [
+    "Il revendique la couronne de France : la guerre de Cent Ans commence sous son règne.",
+    "Il remporte la bataille de Crécy en 1346."
+   ]
+  },
+  {
+   "n": "Richard II",
+   "d": 1377,
+   "f": 1399,
+   "g": "Plantagenêt",
+   "s": "",
+   "fa": [
+    "Il affronte la révolte des paysans de 1381.",
+    "Il est déposé par son cousin Henri de Lancastre."
+   ]
+  },
+  {
+   "n": "Henri IV",
+   "d": 1399,
+   "f": 1413,
+   "g": "Lancastre",
+   "s": "",
+   "fa": [
+    "Premier roi de la maison de Lancastre."
+   ]
+  },
+  {
+   "n": "Henri V",
+   "d": 1413,
+   "f": 1422,
+   "g": "Lancastre",
+   "s": "",
+   "fa": [
+    "Il remporte la bataille d'Azincourt en 1415.",
+    "Le traité de Troyes (1420) fait de lui l'héritier du trône de France."
+   ]
+  },
+  {
+   "n": "Henri VI",
+   "d": 1422,
+   "f": 1461,
+   "g": "Lancastre",
+   "s": "",
+   "fa": [
+    "Il devient roi à moins d'un an.",
+    "La guerre des Deux-Roses éclate sous son règne."
+   ]
+  },
+  {
+   "n": "Édouard IV",
+   "d": 1461,
+   "f": 1483,
+   "g": "York",
+   "s": "",
+   "fa": [
+    "Premier roi de la maison d'York.",
+    "Il gagne le trône pendant la guerre des Deux-Roses."
+   ]
+  },
+  {
+   "n": "Édouard V",
+   "d": 1483,
+   "f": 1483,
+   "g": "York",
+   "s": "",
+   "fa": [
+    "Il disparaît avec son frère dans la Tour de Londres : ce sont les « princes de la Tour »."
+   ]
+  },
+  {
+   "n": "Richard III",
+   "d": 1483,
+   "f": 1485,
+   "g": "York",
+   "s": "",
+   "fa": [
+    "Il est tué à la bataille de Bosworth en 1485.",
+    "Son squelette a été retrouvé en 2012 sous un parking à Leicester."
+   ]
+  },
+  {
+   "n": "Henri VII",
+   "d": 1485,
+   "f": 1509,
+   "g": "Tudor",
+   "s": "",
+   "fa": [
+    "Premier roi de la maison Tudor.",
+    "Il met fin à la guerre des Deux-Roses."
+   ]
+  },
+  {
+   "n": "Henri VIII",
+   "d": 1509,
+   "f": 1547,
+   "g": "Tudor",
+   "s": "",
+   "fa": [
+    "Il a eu six épouses.",
+    "Il rompt avec Rome et fonde l'Église anglicane."
+   ]
+  },
+  {
+   "n": "Édouard VI",
+   "d": 1547,
+   "f": 1553,
+   "g": "Tudor",
+   "s": "",
+   "fa": [
+    "Il devient roi à 9 ans et meurt à 15 ans."
+   ]
+  },
+  {
+   "n": "Marie Ire",
+   "d": 1553,
+   "f": 1558,
+   "g": "Tudor",
+   "s": "Marie la Sanglante|Bloody Mary",
+   "fa": [
+    "Elle rétablit le catholicisme et fait brûler de nombreux protestants."
+   ]
+  },
+  {
+   "n": "Élisabeth Ire",
+   "d": 1558,
+   "f": 1603,
+   "g": "Tudor",
+   "s": "la Reine vierge|Gloriana",
+   "fa": [
+    "Elle fait battre l'Invincible Armada espagnole en 1588.",
+    "Elle fait exécuter Marie Stuart en 1587."
+   ]
+  },
+  {
+   "n": "Jacques Ier",
+   "d": 1603,
+   "f": 1625,
+   "g": "Stuart",
+   "s": "",
+   "fa": [
+    "Il est déjà roi d'Écosse (Jacques VI) lorsqu'il succède à Élisabeth Ire.",
+    "Il réunit les couronnes d'Angleterre et d'Écosse sur une même tête."
+   ]
+  },
+  {
+   "n": "Charles Ier",
+   "d": 1625,
+   "f": 1649,
+   "g": "Stuart",
+   "s": "",
+   "fa": [
+    "Il est décapité en 1649 après la guerre civile."
+   ]
+  },
+  {
+   "n": "Charles II",
+   "d": 1660,
+   "f": 1685,
+   "g": "Stuart",
+   "s": "le Roi Joyeux",
+   "fa": [
+    "La monarchie est rétablie en 1660 après la période de Cromwell.",
+    "Le Grand Incendie de Londres a lieu en 1666 sous son règne."
+   ]
+  },
+  {
+   "n": "Jacques II",
+   "d": 1685,
+   "f": 1688,
+   "g": "Stuart",
+   "s": "",
+   "fa": [
+    "Il est renversé par la Glorieuse Révolution de 1688."
+   ]
+  },
+  {
+   "n": "Marie II",
+   "d": 1689,
+   "f": 1694,
+   "g": "Stuart",
+   "s": "",
+   "fa": [
+    "Elle règne conjointement avec son mari Guillaume III."
+   ]
+  },
+  {
+   "n": "Guillaume III",
+   "d": 1689,
+   "f": 1702,
+   "g": "Orange-Nassau",
+   "s": "Guillaume d'Orange",
+   "fa": [
+    "Il est stathouder des Provinces-Unies avant de devenir roi.",
+    "La Déclaration des droits (Bill of Rights) est adoptée en 1689."
+   ]
+  },
+  {
+   "n": "Anne",
+   "d": 1702,
+   "f": 1714,
+   "g": "Stuart",
+   "s": "",
+   "fa": [
+    "Dernière souveraine de la maison Stuart.",
+    "L'Acte d'Union de 1707 crée le royaume de Grande-Bretagne sous son règne."
+   ]
+  },
+  {
+   "n": "Georges Ier",
+   "d": 1714,
+   "f": 1727,
+   "g": "Hanovre",
+   "s": "",
+   "fa": [
+    "Premier roi de la maison de Hanovre.",
+    "Il ne parle pas bien l'anglais."
+   ]
+  },
+  {
+   "n": "Georges II",
+   "d": 1727,
+   "f": 1760,
+   "g": "Hanovre",
+   "s": "",
+   "fa": [
+    "Il est le dernier roi britannique à avoir commandé ses troupes au combat (Dettingen, 1743)."
+   ]
+  },
+  {
+   "n": "Georges III",
+   "d": 1760,
+   "f": 1820,
+   "g": "Hanovre",
+   "s": "",
+   "fa": [
+    "Il règne pendant l'indépendance américaine (1776).",
+    "Il souffre de troubles mentaux à la fin de sa vie."
+   ]
+  },
+  {
+   "n": "Georges IV",
+   "d": 1820,
+   "f": 1830,
+   "g": "Hanovre",
+   "s": "",
+   "fa": [
+    "Il est régent de 1811 à 1820, à cause de la maladie de son père."
+   ]
+  },
+  {
+   "n": "Guillaume IV",
+   "d": 1830,
+   "f": 1837,
+   "g": "Hanovre",
+   "s": "",
+   "fa": [
+    "Il est surnommé le roi marin car il a servi dans la Royal Navy.",
+    "Le Grand Reform Act est voté en 1832 sous son règne."
+   ]
+  },
+  {
+   "n": "Victoria",
+   "d": 1837,
+   "f": 1901,
+   "g": "Hanovre",
+   "s": "",
+   "fa": [
+    "Elle a le plus long règne du XIXe siècle : plus de 63 ans.",
+    "Elle est proclamée impératrice des Indes en 1876."
+   ]
+  },
+  {
+   "n": "Édouard VII",
+   "d": 1901,
+   "f": 1910,
+   "g": "Saxe-Cobourg et Gotha",
+   "s": "le Pacificateur",
+   "fa": [
+    "Premier roi de la maison de Saxe-Cobourg et Gotha.",
+    "Il contribue au rapprochement avec la France (Entente cordiale, 1904)."
+   ]
+  },
+  {
+   "n": "Georges V",
+   "d": 1910,
+   "f": 1936,
+   "g": "Windsor",
+   "s": "",
+   "fa": [
+    "Il adopte le nom de Windsor en 1917, pendant la Première Guerre mondiale."
+   ]
+  },
+  {
+   "n": "Édouard VIII",
+   "d": 1936,
+   "f": 1936,
+   "g": "Windsor",
+   "s": "",
+   "fa": [
+    "Il abdique en 1936 pour épouser Wallis Simpson."
+   ]
+  },
+  {
+   "n": "Georges VI",
+   "d": 1936,
+   "f": 1952,
+   "g": "Windsor",
+   "s": "",
+   "fa": [
+    "Il est roi pendant la Seconde Guerre mondiale.",
+    "Il est le père d'Élisabeth II."
+   ]
+  },
+  {
+   "n": "Élisabeth II",
+   "d": 1952,
+   "f": 2022,
+   "g": "Windsor",
+   "s": "",
+   "fa": [
+    "Elle règne 70 ans : c'est le plus long règne de l'histoire britannique.",
+    "Elle est couronnée en 1953."
+   ]
+  },
+  {
+   "n": "Charles III",
+   "d": 2022,
+   "g": "Windsor",
+   "s": "",
+   "fa": [
+    "Il est couronné en 2023.",
+    "Il est resté prince de Galles pendant plus de soixante ans."
+   ]
+  }
+ ]
+}

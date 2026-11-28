@@ -179,7 +179,7 @@ private fun distracteurs(s: Serie, exclus: Set<Int>, centre: Int, k: Int): List<
     return (proches + autres).take(k)
 }
 
-private fun surnomUnique(s: Serie, d: Dirigeant): Boolean {
+internal fun surnomUnique(s: Serie, d: Dirigeant): Boolean {
     val premier = d.surnoms.firstOrNull() ?: return false
     val n = normaliser(sansArticle(premier))
     return s.items.count { o -> o.surnoms.any { normaliser(sansArticle(it)) == n } } == 1
@@ -238,6 +238,15 @@ private fun creerQuestion(s: Serie, mode: ModeH): QH? {
             val autres = distracteurs(s, setOf(i), i, 3)
             QH(mode, i, 0, (autres + i).shuffled().map { s.items[it].nom }, s.items[i].nom)
         }
+    }
+}
+
+/** Types de questions possibles pour cette série (pas de question de groupe s'il n'y en a qu'un, etc.). */
+fun modesDisponibles(s: Serie): List<ModeH> = ModeH.entries.filter { m ->
+    when (m) {
+        ModeH.GROUPE -> s.groupes.size >= 2
+        ModeH.SURNOM -> s.items.any { surnomUnique(s, it) }
+        else -> true
     }
 }
 

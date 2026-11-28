@@ -78,6 +78,8 @@ fun EcranFichesH(categorie: Categorie) {
                     if (i < n - 1) LigneFiche("Suivant", serie.items[i + 1].nom)
                 }
             }
+            Spacer(Modifier.height(12.dp))
+            BlocFrise(serie, i)
             if (d.notes.isNotEmpty()) {
                 Spacer(Modifier.height(12.dp))
                 Card(Modifier.fillMaxWidth()) {

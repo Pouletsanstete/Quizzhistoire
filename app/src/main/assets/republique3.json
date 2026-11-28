@@ -1,0 +1,164 @@
+{
+ "id": "republique3",
+ "titre": "3e République (présidents)",
+ "groupeLabel": "Fin du mandat",
+ "debutLabel": "Début du mandat (année)",
+ "finLabel": "Fin du mandat (année)",
+ "qAnnee": "Qui était président de la République en %d ?",
+ "qSucc": "Qui a succédé à %s à l'Élysée ?",
+ "qPred": "Qui a précédé %s à l'Élysée ?",
+ "qGroupe": "Comment s'est terminé le mandat de %s ?",
+ "qSurnom": "Quel président est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux présidents est entré en fonction en premier ?",
+ "items": [
+  {
+   "n": "Adolphe Thiers",
+   "d": 1871,
+   "f": 1873,
+   "g": "Démission",
+   "s": "le Libérateur du territoire",
+   "fa": [
+    "Il réprime la Commune de Paris en 1871.",
+    "Il est renversé par la majorité monarchiste en mai 1873."
+   ]
+  },
+  {
+   "n": "Patrice de Mac Mahon",
+   "d": 1873,
+   "f": 1879,
+   "g": "Démission",
+   "s": "",
+   "fa": [
+    "Il est maréchal de France.",
+    "La crise du 16 mai 1877 l'oppose aux républicains ; il démissionne en 1879."
+   ]
+  },
+  {
+   "n": "Jules Grévy",
+   "d": 1879,
+   "f": 1887,
+   "g": "Démission",
+   "s": "",
+   "fa": [
+    "Il est le premier président vraiment républicain de la 3e République.",
+    "Il démissionne à cause du scandale des décorations (affaire Wilson)."
+   ]
+  },
+  {
+   "n": "Sadi Carnot",
+   "d": 1887,
+   "f": 1894,
+   "g": "Assassiné",
+   "s": "",
+   "fa": [
+    "Il est assassiné à Lyon par l'anarchiste italien Caserio en 1894.",
+    "Il est le petit-fils de Lazare Carnot, « l'organisateur de la victoire » de 1793."
+   ]
+  },
+  {
+   "n": "Jean Casimir-Perier",
+   "d": 1894,
+   "f": 1895,
+   "g": "Démission",
+   "s": "",
+   "fa": [
+    "Il démissionne après six mois, estimant que la fonction a trop peu de pouvoir."
+   ]
+  },
+  {
+   "n": "Félix Faure",
+   "d": 1895,
+   "f": 1899,
+   "g": "Mort en fonction",
+   "s": "",
+   "fa": [
+    "Il meurt à l'Élysée en 1899.",
+    "Il est président au début de l'affaire Dreyfus."
+   ]
+  },
+  {
+   "n": "Émile Loubet",
+   "d": 1899,
+   "f": 1906,
+   "g": "Mandat achevé",
+   "s": "",
+   "fa": [
+    "Il gracie Alfred Dreyfus en 1899.",
+    "La loi de séparation des Églises et de l'État est votée en 1905 sous son mandat."
+   ]
+  },
+  {
+   "n": "Armand Fallières",
+   "d": 1906,
+   "f": 1913,
+   "g": "Mandat achevé",
+   "s": "",
+   "fa": [
+    "Il gracie la quasi-totalité des condamnés à mort pendant son mandat."
+   ]
+  },
+  {
+   "n": "Raymond Poincaré",
+   "d": 1913,
+   "f": 1920,
+   "g": "Mandat achevé",
+   "s": "",
+   "fa": [
+    "Il est président pendant toute la Première Guerre mondiale.",
+    "Il est aussi président du Conseil à plusieurs reprises."
+   ]
+  },
+  {
+   "n": "Paul Deschanel",
+   "d": 1920,
+   "f": 1920,
+   "g": "Démission",
+   "s": "",
+   "fa": [
+    "Il démissionne en septembre 1920, après sept mois, à cause de troubles de santé.",
+    "Il est resté célèbre pour être tombé d'un train en mai 1920."
+   ]
+  },
+  {
+   "n": "Alexandre Millerand",
+   "d": 1920,
+   "f": 1924,
+   "g": "Démission",
+   "s": "",
+   "fa": [
+    "Il démissionne en 1924 après la victoire du Cartel des gauches."
+   ]
+  },
+  {
+   "n": "Gaston Doumergue",
+   "d": 1924,
+   "f": 1931,
+   "g": "Mandat achevé",
+   "s": "Gastounet",
+   "fa": [
+    "Il est président du Conseil en 1934, après les émeutes du 6 février."
+   ]
+  },
+  {
+   "n": "Paul Doumer",
+   "d": 1931,
+   "f": 1932,
+   "g": "Assassiné",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 1932 par Paul Gorgulov, un émigré russe."
+   ]
+  },
+  {
+   "n": "Albert Lebrun",
+   "d": 1932,
+   "f": 1940,
+   "g": "Fin de la 3e République",
+   "s": "",
+   "fa": [
+    "Dernier président de la 3e République.",
+    "Il quitte ses fonctions après le vote des pleins pouvoirs à Pétain en 1940."
+   ]
+  }
+ ]
+}
