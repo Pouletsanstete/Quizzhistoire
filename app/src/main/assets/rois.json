@@ -1,0 +1,418 @@
+{
+ "id": "rois",
+ "titre": "Rois de France",
+ "groupeLabel": "Dynastie",
+ "debutLabel": "Début de règne (année)",
+ "finLabel": "Fin de règne (année)",
+ "qAnnee": "Qui était roi de France en %d ?",
+ "qSucc": "Qui a succédé à %s sur le trône ?",
+ "qPred": "Qui a précédé %s sur le trône ?",
+ "qGroupe": "À quelle dynastie appartient %s ?",
+ "qSurnom": "Quel roi est surnommé « %s » ?",
+ "qOrdre": "Lequel de ces deux rois est monté sur le trône en premier ?",
+ "items": [
+  {
+   "n": "Hugues Capet",
+   "d": 987,
+   "f": 996,
+   "g": "Capétiens directs",
+   "s": "",
+   "fa": [
+    "Il est élu roi en 987 par les grands du royaume.",
+    "Il fonde la dynastie capétienne, qui règne en ligne directe jusqu'en 1328."
+   ]
+  },
+  {
+   "n": "Robert II",
+   "d": 996,
+   "f": 1031,
+   "g": "Capétiens directs",
+   "s": "le Pieux|le Sage",
+   "fa": [
+    "Fils et successeur de Hugues Capet, il a été associé au trône dès 987.",
+    "Il est surnommé le Pieux pour sa grande dévotion."
+   ]
+  },
+  {
+   "n": "Henri Ier",
+   "d": 1031,
+   "f": 1060,
+   "g": "Capétiens directs",
+   "s": "",
+   "fa": [
+    "Il a épousé Anne de Kiev, fille du grand-prince de Kiev.",
+    "Il affronte Guillaume le Bâtard, duc de Normandie."
+   ]
+  },
+  {
+   "n": "Philippe Ier",
+   "d": 1060,
+   "f": 1108,
+   "g": "Capétiens directs",
+   "s": "",
+   "fa": [
+    "Son règne dure presque cinquante ans.",
+    "Il est excommunié à cause de son remariage avec Bertrade de Montfort."
+   ]
+  },
+  {
+   "n": "Louis VI",
+   "d": 1108,
+   "f": 1137,
+   "g": "Capétiens directs",
+   "s": "le Gros|le Batailleur",
+   "fa": [
+    "Il a eu pour conseiller l'abbé Suger.",
+    "Il renforce l'autorité royale en Île-de-France."
+   ]
+  },
+  {
+   "n": "Louis VII",
+   "d": 1137,
+   "f": 1180,
+   "g": "Capétiens directs",
+   "s": "le Jeune",
+   "fa": [
+    "Il épouse Aliénor d'Aquitaine, dont il divorce en 1152.",
+    "Il participe à la deuxième croisade."
+   ]
+  },
+  {
+   "n": "Philippe II",
+   "d": 1180,
+   "f": 1223,
+   "g": "Capétiens directs",
+   "s": "Auguste|Dieudonné",
+   "fa": [
+    "Il remporte la bataille de Bouvines en 1214.",
+    "Il fait construire une enceinte autour de Paris et la forteresse du Louvre.",
+    "Il participe à la troisième croisade."
+   ]
+  },
+  {
+   "n": "Louis VIII",
+   "d": 1223,
+   "f": 1226,
+   "g": "Capétiens directs",
+   "s": "le Lion",
+   "fa": [
+    "Il mène la croisade contre les albigeois et prend Avignon en 1226."
+   ]
+  },
+  {
+   "n": "Louis IX",
+   "d": 1226,
+   "f": 1270,
+   "g": "Capétiens directs",
+   "s": "Saint Louis",
+   "fa": [
+    "Il est canonisé en 1297.",
+    "Il fait construire la Sainte-Chapelle pour abriter la couronne d'épines.",
+    "Il meurt à Tunis lors de la huitième croisade."
+   ]
+  },
+  {
+   "n": "Philippe III",
+   "d": 1270,
+   "f": 1285,
+   "g": "Capétiens directs",
+   "s": "le Hardi",
+   "fa": [
+    "Il meurt à Perpignan en 1285, lors de la croisade d'Aragon."
+   ]
+  },
+  {
+   "n": "Philippe IV",
+   "d": 1285,
+   "f": 1314,
+   "g": "Capétiens directs",
+   "s": "le Bel",
+   "fa": [
+    "Il fait arrêter les Templiers en 1307.",
+    "Il convoque les premiers États généraux en 1302.",
+    "Il s'oppose au pape Boniface VIII (attentat d'Anagni)."
+   ]
+  },
+  {
+   "n": "Louis X",
+   "d": 1314,
+   "f": 1316,
+   "g": "Capétiens directs",
+   "s": "le Hutin",
+   "fa": [
+    "Il est surnommé le Hutin, c'est-à-dire le querelleur.",
+    "À sa mort, son fils posthume Jean Ier lui succède."
+   ]
+  },
+  {
+   "n": "Jean Ier",
+   "d": 1316,
+   "f": 1316,
+   "g": "Capétiens directs",
+   "s": "le Posthume",
+   "fa": [
+    "Il est roi dès sa naissance et meurt quelques jours plus tard.",
+    "Après lui, son oncle Philippe V monte sur le trône."
+   ]
+  },
+  {
+   "n": "Philippe V",
+   "d": 1316,
+   "f": 1322,
+   "g": "Capétiens directs",
+   "s": "le Long",
+   "fa": [
+    "Il écarte sa nièce Jeanne de la succession : l'exclusion des femmes du trône s'installe."
+   ]
+  },
+  {
+   "n": "Charles IV",
+   "d": 1322,
+   "f": 1328,
+   "g": "Capétiens directs",
+   "s": "le Bel",
+   "fa": [
+    "Dernier roi capétien direct : sa mort sans héritier mâle ouvre la voie aux Valois."
+   ]
+  },
+  {
+   "n": "Philippe VI",
+   "d": 1328,
+   "f": 1350,
+   "g": "Valois",
+   "s": "",
+   "fa": [
+    "Premier roi de la dynastie des Valois.",
+    "La guerre de Cent Ans commence sous son règne (1337).",
+    "Il subit la défaite de Crécy en 1346.",
+    "La peste noire frappe le royaume en 1348."
+   ]
+  },
+  {
+   "n": "Jean II",
+   "d": 1350,
+   "f": 1364,
+   "g": "Valois",
+   "s": "le Bon",
+   "fa": [
+    "Il est fait prisonnier par les Anglais à Poitiers en 1356.",
+    "Le franc est créé en 1360 pour payer sa rançon."
+   ]
+  },
+  {
+   "n": "Charles V",
+   "d": 1364,
+   "f": 1380,
+   "g": "Valois",
+   "s": "le Sage",
+   "fa": [
+    "Il reconquiert une grande partie des territoires perdus avec Du Guesclin.",
+    "Il fait commencer la construction de la Bastille."
+   ]
+  },
+  {
+   "n": "Charles VI",
+   "d": 1380,
+   "f": 1422,
+   "g": "Valois",
+   "s": "le Fou|le Bien-Aimé",
+   "fa": [
+    "Il souffre de crises de folie.",
+    "Le traité de Troyes (1420) prépare le passage de la couronne au roi d'Angleterre."
+   ]
+  },
+  {
+   "n": "Charles VII",
+   "d": 1422,
+   "f": 1461,
+   "g": "Valois",
+   "s": "le Victorieux|le Bien Servi",
+   "fa": [
+    "Il est sacré à Reims en 1429 grâce à Jeanne d'Arc.",
+    "La guerre de Cent Ans s'achève en 1453 sous son règne."
+   ]
+  },
+  {
+   "n": "Louis XI",
+   "d": 1461,
+   "f": 1483,
+   "g": "Valois",
+   "s": "le Prudent|l'Universelle Araigne",
+   "fa": [
+    "Il vient à bout de Charles le Téméraire, duc de Bourgogne.",
+    "Il développe la poste royale."
+   ]
+  },
+  {
+   "n": "Charles VIII",
+   "d": 1483,
+   "f": 1498,
+   "g": "Valois",
+   "s": "l'Affable",
+   "fa": [
+    "Il mène la première guerre d'Italie (1494-1495).",
+    "Il épouse Anne de Bretagne en 1491."
+   ]
+  },
+  {
+   "n": "Louis XII",
+   "d": 1498,
+   "f": 1515,
+   "g": "Valois",
+   "s": "le Père du peuple",
+   "fa": [
+    "Il épouse Anne de Bretagne après la mort de Charles VIII."
+   ]
+  },
+  {
+   "n": "François Ier",
+   "d": 1515,
+   "f": 1547,
+   "g": "Valois",
+   "s": "le Roi-Chevalier|le Père des lettres",
+   "fa": [
+    "Il remporte la bataille de Marignan en 1515.",
+    "Il est fait prisonnier à Pavie en 1525.",
+    "L'ordonnance de Villers-Cotterêts (1539) impose le français dans les actes officiels.",
+    "Il accueille Léonard de Vinci à Amboise."
+   ]
+  },
+  {
+   "n": "Henri II",
+   "d": 1547,
+   "f": 1559,
+   "g": "Valois",
+   "s": "",
+   "fa": [
+    "Il meurt en 1559 lors d'un tournoi, blessé à l'œil.",
+    "Il est l'époux de Catherine de Médicis."
+   ]
+  },
+  {
+   "n": "François II",
+   "d": 1559,
+   "f": 1560,
+   "g": "Valois",
+   "s": "",
+   "fa": [
+    "Il meurt à 16 ans, en 1560.",
+    "Il est l'époux de Marie Stuart, reine d'Écosse."
+   ]
+  },
+  {
+   "n": "Charles IX",
+   "d": 1560,
+   "f": 1574,
+   "g": "Valois",
+   "s": "",
+   "fa": [
+    "Le massacre de la Saint-Barthélemy a lieu en 1572 sous son règne."
+   ]
+  },
+  {
+   "n": "Henri III",
+   "d": 1574,
+   "f": 1589,
+   "g": "Valois",
+   "s": "",
+   "fa": [
+    "Il est assassiné en 1589 par le moine Jacques Clément.",
+    "Dernier roi de la dynastie des Valois."
+   ]
+  },
+  {
+   "n": "Henri IV",
+   "d": 1589,
+   "f": 1610,
+   "g": "Bourbons",
+   "s": "le Vert Galant|le Bon Roi Henri",
+   "fa": [
+    "Premier roi Bourbon.",
+    "Il se convertit au catholicisme en 1593.",
+    "Il signe l'édit de Nantes en 1598.",
+    "Il est assassiné par Ravaillac en 1610."
+   ]
+  },
+  {
+   "n": "Louis XIII",
+   "d": 1610,
+   "f": 1643,
+   "g": "Bourbons",
+   "s": "le Juste",
+   "fa": [
+    "Il monte sur le trône à 8 ans.",
+    "Richelieu est son principal ministre."
+   ]
+  },
+  {
+   "n": "Louis XIV",
+   "d": 1643,
+   "f": 1715,
+   "g": "Bourbons",
+   "s": "le Roi-Soleil|le Grand|Louis le Grand",
+   "fa": [
+    "Il a le plus long règne de l'histoire de France : 72 ans.",
+    "Il installe la cour à Versailles.",
+    "Il révoque l'édit de Nantes en 1685."
+   ]
+  },
+  {
+   "n": "Louis XV",
+   "d": 1715,
+   "f": 1774,
+   "g": "Bourbons",
+   "s": "le Bien-Aimé",
+   "fa": [
+    "Il règne 59 ans.",
+    "La guerre de Sept Ans entraîne la perte du Canada en 1763."
+   ]
+  },
+  {
+   "n": "Louis XVI",
+   "d": 1774,
+   "f": 1792,
+   "g": "Bourbons",
+   "s": "",
+   "fa": [
+    "Il est guillotiné en janvier 1793.",
+    "La Révolution éclate en 1789 sous son règne.",
+    "Il soutient les insurgés américains."
+   ]
+  },
+  {
+   "n": "Louis XVIII",
+   "d": 1814,
+   "f": 1824,
+   "g": "Bourbons",
+   "s": "le Désiré",
+   "fa": [
+    "Il est le frère de Louis XVI et de Charles X.",
+    "Il octroie la Charte de 1814.",
+    "Il doit fuir pendant les Cent-Jours en 1815."
+   ]
+  },
+  {
+   "n": "Charles X",
+   "d": 1824,
+   "f": 1830,
+   "g": "Bourbons",
+   "s": "",
+   "fa": [
+    "Il est sacré à Reims en 1825.",
+    "La conquête d'Alger a lieu en 1830 sous son règne.",
+    "Les Trois Glorieuses de juillet 1830 le renversent."
+   ]
+  },
+  {
+   "n": "Louis-Philippe Ier",
+   "d": 1830,
+   "f": 1848,
+   "g": "Orléans",
+   "s": "le Roi-Citoyen",
+   "fa": [
+    "Il est « roi des Français » et non « roi de France ».",
+    "Il est renversé par la révolution de 1848."
+   ]
+  }
+ ]
+}

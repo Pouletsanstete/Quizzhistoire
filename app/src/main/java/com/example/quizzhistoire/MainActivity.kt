@@ -1,0 +1,105 @@
+// ============================================================================
+// QUIZZ HISTOIRE - Activité, navigation, menus
+// ============================================================================
+
+package com.example.quizzhistoire
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+/** dispo = false : catégorie en chantier, cachée dans le menu. */
+data class Categorie(val id: String, val titre: String, val fichier: String, val dispo: Boolean)
+
+val CATEGORIES = listOf(
+    Categorie("rois", "Rois de France", "rois.json", true)
+)
+
+enum class Ecran { MENU, LISTE_QUIZ, QUIZ, FICHES_CHOIX, FICHES }
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent { QuizzHistoireApp() }
+    }
+}
+
+@Composable
+fun QuizzHistoireApp() {
+    var ecran by remember { mutableStateOf(Ecran.MENU) }
+    var categorie by remember { mutableStateOf(CATEGORIES[0]) }
+
+    // Le quiz gère lui-même son bouton retour (confirmation pendant une partie).
+    BackHandler(enabled = ecran == Ecran.LISTE_QUIZ || ecran == Ecran.FICHES_CHOIX || ecran == Ecran.FICHES) {
+        ecran = when (ecran) {
+            Ecran.FICHES -> Ecran.FICHES_CHOIX
+            else -> Ecran.MENU
+        }
+    }
+
+    MaterialTheme {
+        Surface(Modifier.fillMaxSize()) {
+            // marges : rien ne passe sous la barre de navigation ni sous le clavier
+            Box(Modifier.fillMaxSize().systemBarsPadding().imePadding()) {
+                when (ecran) {
+                    Ecran.MENU -> EcranMenu(
+                        onJouer = { ecran = Ecran.LISTE_QUIZ },
+                        onFiches = { ecran = Ecran.FICHES_CHOIX }
+                    )
+                    Ecran.LISTE_QUIZ -> EcranListe("Choisis un quiz") { c ->
+                        categorie = c
+                        ecran = Ecran.QUIZ
+                    }
+                    Ecran.QUIZ -> QuizSerie(categorie, onRetour = { ecran = Ecran.LISTE_QUIZ })
+                    Ecran.FICHES_CHOIX -> EcranListe("Fiches") { c ->
+                        categorie = c
+                        ecran = Ecran.FICHES
+                    }
+                    Ecran.FICHES -> EcranFichesH(categorie)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun EcranMenu(onJouer: () -> Unit, onFiches: () -> Unit) {
+    Column(
+        Modifier.fillMaxSize().padding(24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center
+    ) {
+        Text("Quizz Histoire", fontSize = 36.sp, fontWeight = FontWeight.Bold)
+        Text("Entraînement aux quiz d'histoire", fontSize = 15.sp, color = Color.Gray)
+        Spacer(Modifier.height(48.dp))
+        Button(onClick = onJouer, Modifier.fillMaxWidth().height(64.dp)) { Text("Jouer", fontSize = 22.sp) }
+        Spacer(Modifier.height(16.dp))
+        OutlinedButton(onClick = onFiches, Modifier.fillMaxWidth().height(64.dp)) { Text("Fiches", fontSize = 22.sp) }
+    }
+}
+
+@Composable
+fun EcranListe(titre: String, onChoix: (Categorie) -> Unit) {
+    Column(Modifier.fillMaxSize().padding(20.dp)) {
+        Text(titre, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(12.dp))
+        CATEGORIES.filter { it.dispo }.forEach { c ->
+            Button(
+                onClick = { onChoix(c) },
+                modifier = Modifier.fillMaxWidth().height(60.dp)
+            ) { Text(c.titre, fontSize = 18.sp) }
+            Spacer(Modifier.height(8.dp))
+        }
+    }
+}
