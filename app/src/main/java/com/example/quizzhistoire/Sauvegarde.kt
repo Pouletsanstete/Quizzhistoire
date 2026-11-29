@@ -69,6 +69,52 @@ fun lirePartieH(ctx: Context, id: String, serie: Serie): PartieH? {
     }
 }
 
+// ---------------------------------------------------------------- mythologies
+
+data class PartieM(val questions: List<QM>, val index: Int, val reponses: List<Boolean>)
+
+fun sauverPartieM(ctx: Context, cle: String, questions: List<QM>, index: Int, reponses: List<Boolean>) {
+    val q = JSONArray()
+    questions.forEach { x ->
+        q.put(
+            JSONObject()
+                .put("m", x.mode.name)
+                .put("i", x.idx)
+                .put("e", x.enonce)
+                .put("c", JSONArray(x.choix))
+                .put("b", x.bonne)
+        )
+    }
+    val r = JSONArray()
+    reponses.forEach { r.put(it) }
+    prefs(ctx).edit().putString(cle, JSONObject().put("q", q).put("i", index).put("r", r).toString()).apply()
+}
+
+fun effacerPartieM(ctx: Context, cle: String) {
+    prefs(ctx).edit().remove(cle).apply()
+}
+
+fun lirePartieM(ctx: Context, cle: String, p: Pantheon): PartieM? {
+    try {
+        val s = prefs(ctx).getString(cle, null) ?: return null
+        val o = JSONObject(s)
+        val q = o.getJSONArray("q")
+        val r = o.getJSONArray("r")
+        val questions = List(q.length()) { k ->
+            val e = q.getJSONObject(k)
+            val c = e.getJSONArray("c")
+            val idx = e.getInt("i")
+            if (idx !in p.items.indices) return null
+            QM(ModeM.valueOf(e.getString("m")), idx, e.getString("e"), List(c.length()) { j -> c.getString(j) }, e.getString("b"))
+        }
+        val index = o.getInt("i")
+        if (questions.isEmpty() || index !in questions.indices) return null
+        return PartieM(questions, index, List(r.length()) { r.getBoolean(it) })
+    } catch (e: Exception) {
+        return null
+    }
+}
+
 @Composable
 fun DialogQuitter(onContinuer: () -> Unit, onPause: () -> Unit, onAbandonner: () -> Unit) {
     AlertDialog(

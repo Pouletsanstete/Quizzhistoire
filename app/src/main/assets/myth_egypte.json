@@ -1,0 +1,846 @@
+{
+ "id": "egypte",
+ "titre": "Mythologie égyptienne",
+ "dossier": "egypte",
+ "items": [
+  {
+   "id": "re",
+   "n": "Rê",
+   "t": "Dieu du soleil",
+   "g": "Divinités solaires",
+   "dom": [
+    "le soleil",
+    "la création du monde"
+   ],
+   "rep": "Homme à tête de faucon, coiffé d'un disque solaire entouré d'un cobra",
+   "sym": [
+    "faucon",
+    "disque solaire",
+    "barque solaire"
+   ],
+   "cu": [
+    "Héliopolis"
+   ],
+   "fa": [
+    "Il traverse le ciel chaque jour dans sa barque solaire.",
+    "La nuit, il voyage dans le monde souterrain (la Douât) et affronte Apophis.",
+    "À partir de la IVe dynastie, le pharaon porte le titre de « fils de Rê »."
+   ],
+   "na": [
+    "Râ",
+    "Ra",
+    "Ré"
+   ]
+  },
+  {
+   "id": "atoum",
+   "n": "Atoum",
+   "t": "Dieu créateur d'Héliopolis",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "la création",
+    "le soleil couchant"
+   ],
+   "rep": "Homme coiffé de la double couronne",
+   "sym": [
+    "double couronne"
+   ],
+   "cu": [
+    "Héliopolis"
+   ],
+   "fa": [
+    "Il s'est créé lui-même au sein des eaux primordiales du Noun.",
+    "Son nom évoque la totalité et l'achèvement.",
+    "Il représente le soleil couchant."
+   ],
+   "na": [
+    "Atum",
+    "Toum"
+   ],
+   "en": [
+    "Shou",
+    "Tefnout"
+   ]
+  },
+  {
+   "id": "shou",
+   "n": "Shou",
+   "t": "Dieu de l'air",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "l'air"
+   ],
+   "rep": "Homme coiffé d'une plume d'autruche",
+   "sym": [
+    "plume d'autruche"
+   ],
+   "cu": [
+    "Héliopolis",
+    "Léontopolis"
+   ],
+   "fa": [
+    "Il soulève Nout, le ciel, au-dessus de Geb, la terre.",
+    "Il est l'époux de sa sœur Tefnout."
+   ],
+   "na": [
+    "Shu"
+   ],
+   "ep": "Tefnout",
+   "pe": "Atoum",
+   "en": [
+    "Geb",
+    "Nout"
+   ]
+  },
+  {
+   "id": "tefnout",
+   "n": "Tefnout",
+   "t": "Déesse de l'humidité",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "l'humidité"
+   ],
+   "rep": "Femme à tête de lionne, coiffée d'un disque solaire",
+   "sym": [
+    "lionne"
+   ],
+   "cu": [
+    "Héliopolis",
+    "Léontopolis"
+   ],
+   "fa": [
+    "Elle est la sœur et l'épouse de Shou.",
+    "Dans le mythe de l'Œil de Rê, elle s'éloigne en colère vers la Nubie."
+   ],
+   "na": [
+    "Tefnut"
+   ],
+   "x": "F",
+   "ep": "Shou",
+   "pe": "Atoum",
+   "en": [
+    "Geb",
+    "Nout"
+   ]
+  },
+  {
+   "id": "geb",
+   "n": "Geb",
+   "t": "Dieu de la terre",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "la terre"
+   ],
+   "rep": "Homme à la peau verte, parfois coiffé d'une oie",
+   "sym": [
+    "oie",
+    "peau verte"
+   ],
+   "cu": [
+    "Héliopolis"
+   ],
+   "fa": [
+    "Les tremblements de terre étaient attribués à son rire.",
+    "Sa peau est verte, couleur de la végétation.",
+    "Il est le père d'Osiris, d'Isis, de Seth et de Nephthys."
+   ],
+   "na": [
+    "Keb"
+   ],
+   "ep": "Nout",
+   "pe": "Shou",
+   "me": "Tefnout",
+   "en": [
+    "Osiris",
+    "Isis",
+    "Seth",
+    "Nephthys"
+   ]
+  },
+  {
+   "id": "nout",
+   "n": "Nout",
+   "t": "Déesse du ciel",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "le ciel"
+   ],
+   "rep": "Femme à la peau bleue constellée d'étoiles, souvent arquée au-dessus de la terre",
+   "sym": [
+    "voûte étoilée",
+    "jarre"
+   ],
+   "cu": [
+    "Héliopolis"
+   ],
+   "fa": [
+    "Son corps arqué forme la voûte du ciel.",
+    "Elle avale le soleil chaque soir et le remet au monde à l'aube.",
+    "On la représente souvent sur le couvercle des sarcophages pour protéger le défunt."
+   ],
+   "na": [
+    "Nut"
+   ],
+   "x": "F",
+   "ep": "Geb",
+   "pe": "Shou",
+   "me": "Tefnout",
+   "en": [
+    "Osiris",
+    "Isis",
+    "Seth",
+    "Nephthys"
+   ]
+  },
+  {
+   "id": "osiris",
+   "n": "Osiris",
+   "t": "Dieu des morts et de la résurrection",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "les morts",
+    "la résurrection",
+    "la végétation"
+   ],
+   "rep": "Homme momifié à la peau verte, coiffé de la couronne atef, tenant la crosse et le fléau",
+   "sym": [
+    "crosse et fléau",
+    "couronne atef",
+    "peau verte"
+   ],
+   "cu": [
+    "Abydos",
+    "Busiris"
+   ],
+   "fa": [
+    "Il est assassiné par son frère Seth, puis ramené à la vie par Isis.",
+    "Il règne sur les morts dans l'au-delà.",
+    "Sa peau verte symbolise la renaissance de la végétation."
+   ],
+   "na": [
+    "Ousir"
+   ],
+   "ep": "Isis",
+   "pe": "Geb",
+   "me": "Nout",
+   "en": [
+    "Horus"
+   ]
+  },
+  {
+   "id": "isis",
+   "n": "Isis",
+   "t": "Déesse de la magie et de la maternité",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "la magie",
+    "la maternité"
+   ],
+   "rep": "Femme coiffée d'un trône",
+   "sym": [
+    "trône",
+    "nœud d'Isis",
+    "ailes"
+   ],
+   "cu": [
+    "Philae"
+   ],
+   "fa": [
+    "Elle retrouve les morceaux du corps d'Osiris, démembré par Seth.",
+    "Elle élève son fils Horus dans les marais du Delta.",
+    "Son culte s'est étendu à tout le monde romain."
+   ],
+   "na": [
+    "Aset"
+   ],
+   "x": "F",
+   "ep": "Osiris",
+   "pe": "Geb",
+   "me": "Nout",
+   "en": [
+    "Horus"
+   ]
+  },
+  {
+   "id": "seth",
+   "n": "Seth",
+   "t": "Dieu du chaos et du désert",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "le chaos",
+    "le désert",
+    "les orages"
+   ],
+   "rep": "Homme à tête d'animal fabuleux (l'animal séthien) au long museau recourbé",
+   "sym": [
+    "animal séthien"
+   ],
+   "cu": [
+    "Noubt (Ombos)"
+   ],
+   "fa": [
+    "Il assassine son frère Osiris.",
+    "Il est le dieu des tempêtes et des déserts.",
+    "Dans certaines traditions, il protège la barque de Rê contre Apophis."
+   ],
+   "na": [
+    "Set"
+   ],
+   "ep": "Nephthys",
+   "pe": "Geb",
+   "me": "Nout"
+  },
+  {
+   "id": "nephthys",
+   "n": "Nephthys",
+   "t": "Déesse protectrice des défunts",
+   "g": "Ennéade d'Héliopolis",
+   "dom": [
+    "le deuil",
+    "la protection des défunts"
+   ],
+   "rep": "Femme coiffée d'une maison surmontée d'une corbeille",
+   "sym": [
+    "maison et corbeille"
+   ],
+   "cu": [],
+   "fa": [
+    "Elle est la sœur d'Isis et d'Osiris.",
+    "Elle pleure les morts aux côtés d'Isis : les deux sœurs sont les « pleureuses ».",
+    "Son nom signifie « maîtresse de la maison »."
+   ],
+   "na": [
+    "Nephtys"
+   ],
+   "x": "F",
+   "ep": "Seth",
+   "pe": "Geb",
+   "me": "Nout",
+   "en": [
+    "Anubis"
+   ]
+  },
+  {
+   "id": "horus",
+   "n": "Horus",
+   "t": "Dieu du ciel et de la royauté",
+   "g": "Autres divinités",
+   "dom": [
+    "la royauté",
+    "le ciel"
+   ],
+   "rep": "Homme à tête de faucon, coiffé de la double couronne",
+   "sym": [
+    "faucon",
+    "œil oudjat",
+    "double couronne"
+   ],
+   "cu": [
+    "Edfou"
+   ],
+   "fa": [
+    "Il combat Seth pour reprendre le trône de son père Osiris.",
+    "Il perd un œil dans le combat : l'œil oudjat devient un symbole de protection.",
+    "Le pharaon est considéré comme l'incarnation d'Horus vivant."
+   ],
+   "na": [
+    "Hor"
+   ],
+   "pe": "Osiris",
+   "me": "Isis"
+  },
+  {
+   "id": "anubis",
+   "n": "Anubis",
+   "t": "Dieu de l'embaumement",
+   "g": "Autres divinités",
+   "dom": [
+    "l'embaumement",
+    "les nécropoles"
+   ],
+   "rep": "Homme à tête de chacal noir",
+   "sym": [
+    "chacal"
+   ],
+   "cu": [
+    "Cynopolis"
+   ],
+   "fa": [
+    "Il guide les défunts vers la salle du jugement.",
+    "Il dirige l'embaumement des morts.",
+    "Sa tête de chacal rappelle les chacals qui rôdaient près des nécropoles."
+   ],
+   "na": [
+    "Anoubis"
+   ],
+   "me": "Nephthys"
+  },
+  {
+   "id": "thot",
+   "n": "Thot",
+   "t": "Dieu de l'écriture et de la sagesse",
+   "g": "Autres divinités",
+   "dom": [
+    "l'écriture",
+    "la sagesse",
+    "la lune"
+   ],
+   "rep": "Homme à tête d'ibis, coiffé d'un croissant de lune",
+   "sym": [
+    "ibis",
+    "babouin",
+    "palette de scribe"
+   ],
+   "cu": [
+    "Hermopolis"
+   ],
+   "fa": [
+    "Il note le résultat de la pesée du cœur dans l'au-delà.",
+    "Il est considéré comme l'inventeur de l'écriture hiéroglyphique.",
+    "Il peut être représenté en ibis ou en babouin."
+   ],
+   "na": [
+    "Thoth",
+    "Djehouty"
+   ]
+  },
+  {
+   "id": "maat",
+   "n": "Maât",
+   "t": "Déesse de la vérité et de la justice",
+   "g": "Autres divinités",
+   "dom": [
+    "la justice",
+    "la vérité",
+    "l'ordre du monde"
+   ],
+   "rep": "Femme coiffée d'une plume d'autruche",
+   "sym": [
+    "plume d'autruche"
+   ],
+   "cu": [],
+   "fa": [
+    "Lors de la pesée du cœur, sa plume sert de contrepoids.",
+    "Elle représente l'ordre cosmique et la justice.",
+    "Le pharaon a pour devoir de « faire Maât »."
+   ],
+   "na": [
+    "Maat"
+   ],
+   "x": "F",
+   "pe": "Rê"
+  },
+  {
+   "id": "hathor",
+   "n": "Hathor",
+   "t": "Déesse de l'amour et de la joie",
+   "g": "Autres divinités",
+   "dom": [
+    "l'amour",
+    "la musique et la danse",
+    "la joie"
+   ],
+   "rep": "Femme coiffée de cornes de vache encadrant un disque solaire",
+   "sym": [
+    "vache",
+    "sistre",
+    "disque solaire entre des cornes"
+   ],
+   "cu": [
+    "Dendérah"
+   ],
+   "fa": [
+    "Elle est la déesse de la musique et de la danse.",
+    "Son temple le plus célèbre est celui de Dendérah.",
+    "Elle est parfois représentée en vache."
+   ],
+   "na": [
+    "Athyr"
+   ],
+   "x": "F"
+  },
+  {
+   "id": "bastet",
+   "n": "Bastet",
+   "t": "Déesse protectrice du foyer",
+   "g": "Autres divinités",
+   "dom": [
+    "les chats",
+    "la protection du foyer"
+   ],
+   "rep": "Femme à tête de chat, tenant un sistre",
+   "sym": [
+    "chat",
+    "sistre"
+   ],
+   "cu": [
+    "Bubastis"
+   ],
+   "fa": [
+    "Elle est d'abord une lionne avant de devenir une chatte.",
+    "Hérodote décrit les fêtes de Bubastis, très populaires.",
+    "Les chats momifiés sont très nombreux dans ses sanctuaires."
+   ],
+   "na": [
+    "Bast"
+   ],
+   "x": "F"
+  },
+  {
+   "id": "sekhmet",
+   "n": "Sekhmet",
+   "t": "Déesse guerrière et guérisseuse",
+   "g": "Triade de Memphis",
+   "dom": [
+    "la guerre",
+    "la guérison"
+   ],
+   "rep": "Femme à tête de lionne, vêtue de rouge, coiffée d'un disque solaire",
+   "sym": [
+    "lionne",
+    "disque solaire"
+   ],
+   "cu": [
+    "Memphis"
+   ],
+   "fa": [
+    "Son nom signifie « la Puissante ».",
+    "Dans un mythe, elle manque d'anéantir l'humanité, arrêtée par de la bière teintée en rouge.",
+    "Elle est aussi invoquée pour guérir les maladies."
+   ],
+   "x": "F",
+   "ep": "Ptah",
+   "en": [
+    "Néfertoum"
+   ]
+  },
+  {
+   "id": "sobek",
+   "n": "Sobek",
+   "t": "Dieu crocodile du Nil",
+   "g": "Autres divinités",
+   "dom": [
+    "le Nil",
+    "la fertilité",
+    "la force"
+   ],
+   "rep": "Homme à tête de crocodile",
+   "sym": [
+    "crocodile"
+   ],
+   "cu": [
+    "Kôm Ombo",
+    "Crocodilopolis"
+   ],
+   "fa": [
+    "Il est vénéré à Kôm Ombo et dans le Fayoum.",
+    "Des crocodiles sacrés y étaient élevés et momifiés.",
+    "Il est parfois assimilé à Rê sous le nom de Sobek-Rê."
+   ],
+   "na": [
+    "Sebek",
+    "Souchos"
+   ]
+  },
+  {
+   "id": "ptah",
+   "n": "Ptah",
+   "t": "Dieu des artisans et créateur",
+   "g": "Triade de Memphis",
+   "dom": [
+    "l'artisanat",
+    "la création par la parole"
+   ],
+   "rep": "Homme momifié coiffé d'une calotte, tenant un sceptre",
+   "sym": [
+    "momie",
+    "sceptre ouas-djed-ânkh"
+   ],
+   "cu": [
+    "Memphis"
+   ],
+   "fa": [
+    "Selon la théologie de Memphis, il crée le monde par la pensée et la parole.",
+    "C'est le patron des artisans et des sculpteurs.",
+    "On le représente toujours enveloppé comme une momie."
+   ],
+   "ep": "Sekhmet",
+   "en": [
+    "Néfertoum"
+   ]
+  },
+  {
+   "id": "nefertoum",
+   "n": "Néfertoum",
+   "t": "Dieu du lotus et des parfums",
+   "g": "Triade de Memphis",
+   "dom": [
+    "les parfums",
+    "le lotus"
+   ],
+   "rep": "Homme coiffé d'une fleur de lotus",
+   "sym": [
+    "fleur de lotus"
+   ],
+   "cu": [
+    "Memphis"
+   ],
+   "fa": [
+    "Il est représenté avec une fleur de lotus sur la tête.",
+    "Il symbolise le lotus bleu né au début des temps."
+   ],
+   "na": [
+    "Nefertem"
+   ],
+   "pe": "Ptah",
+   "me": "Sekhmet"
+  },
+  {
+   "id": "amon",
+   "n": "Amon",
+   "t": "Dieu de Thèbes et roi des dieux",
+   "g": "Triade thébaine",
+   "dom": [
+    "la royauté des dieux",
+    "le mystère"
+   ],
+   "rep": "Homme à la peau bleue, coiffé de deux hautes plumes",
+   "sym": [
+    "deux hautes plumes",
+    "bélier",
+    "oie"
+   ],
+   "cu": [
+    "Thèbes",
+    "Karnak"
+   ],
+   "fa": [
+    "Son nom signifie « le Caché ».",
+    "Fusionné avec Rê, il devient Amon-Rê, roi des dieux.",
+    "Son grand temple est celui de Karnak, à Thèbes."
+   ],
+   "na": [
+    "Amon-Rê",
+    "Amon-Ré",
+    "Amen",
+    "Amun"
+   ],
+   "ep": "Mout",
+   "en": [
+    "Khonsou"
+   ]
+  },
+  {
+   "id": "mout",
+   "n": "Mout",
+   "t": "Déesse mère de Thèbes",
+   "g": "Triade thébaine",
+   "dom": [
+    "la maternité"
+   ],
+   "rep": "Femme coiffée d'une dépouille de vautour",
+   "sym": [
+    "vautour"
+   ],
+   "cu": [
+    "Karnak"
+   ],
+   "fa": [
+    "Son nom signifie « mère ».",
+    "Elle porte une coiffe en forme de vautour.",
+    "Son temple se trouve à Karnak."
+   ],
+   "na": [
+    "Mut"
+   ],
+   "x": "F",
+   "ep": "Amon",
+   "en": [
+    "Khonsou"
+   ]
+  },
+  {
+   "id": "khonsou",
+   "n": "Khonsou",
+   "t": "Dieu de la lune",
+   "g": "Triade thébaine",
+   "dom": [
+    "la lune",
+    "le temps"
+   ],
+   "rep": "Homme momifié coiffé d'un croissant de lune et d'un disque",
+   "sym": [
+    "croissant de lune"
+   ],
+   "cu": [
+    "Karnak"
+   ],
+   "fa": [
+    "Son nom signifie « le Voyageur ».",
+    "Il parcourt le ciel nocturne sous la forme de la lune."
+   ],
+   "na": [
+    "Khonsu",
+    "Chons"
+   ],
+   "pe": "Amon",
+   "me": "Mout"
+  },
+  {
+   "id": "khnoum",
+   "n": "Khnoum",
+   "t": "Dieu potier et gardien des sources du Nil",
+   "g": "Autres divinités",
+   "dom": [
+    "la création des hommes",
+    "les sources du Nil"
+   ],
+   "rep": "Homme à tête de bélier",
+   "sym": [
+    "bélier",
+    "tour de potier"
+   ],
+   "cu": [
+    "Éléphantine"
+   ],
+   "fa": [
+    "Il façonne les humains sur son tour de potier.",
+    "Il contrôle les crues du Nil depuis Éléphantine."
+   ],
+   "na": [
+    "Khnum",
+    "Chnoum"
+   ]
+  },
+  {
+   "id": "montou",
+   "n": "Montou",
+   "t": "Dieu de la guerre de Thèbes",
+   "g": "Autres divinités",
+   "dom": [
+    "la guerre"
+   ],
+   "rep": "Homme à tête de faucon, coiffé d'un disque et de deux plumes",
+   "sym": [
+    "faucon",
+    "taureau"
+   ],
+   "cu": [
+    "Hermonthis",
+    "Thèbes"
+   ],
+   "fa": [
+    "C'est un dieu guerrier, protecteur des pharaons de la XIe dynastie.",
+    "Il est représenté avec une tête de faucon et un disque solaire."
+   ],
+   "na": [
+    "Montu",
+    "Month"
+   ]
+  },
+  {
+   "id": "neith",
+   "n": "Neith",
+   "t": "Déesse de la guerre et du tissage",
+   "g": "Autres divinités",
+   "dom": [
+    "la guerre",
+    "la chasse",
+    "le tissage"
+   ],
+   "rep": "Femme coiffée de la couronne rouge, tenant un arc et des flèches",
+   "sym": [
+    "arc et flèches",
+    "couronne rouge"
+   ],
+   "cu": [
+    "Saïs"
+   ],
+   "fa": [
+    "Elle est l'une des plus anciennes divinités égyptiennes.",
+    "Elle est la protectrice de Saïs, capitale à l'époque tardive."
+   ],
+   "na": [
+    "Neit",
+    "Net"
+   ],
+   "x": "F"
+  },
+  {
+   "id": "apophis",
+   "n": "Apophis",
+   "t": "Serpent du chaos",
+   "g": "Forces du chaos",
+   "dom": [
+    "le chaos",
+    "les ténèbres"
+   ],
+   "rep": "Immense serpent",
+   "sym": [
+    "serpent"
+   ],
+   "cu": [],
+   "fa": [
+    "Il attaque chaque nuit la barque solaire de Rê.",
+    "Il est vaincu à chaque fois, mais renaît toujours.",
+    "Les prêtres accomplissaient des rituels pour le repousser."
+   ],
+   "na": [
+    "Apophis",
+    "Apep",
+    "Apopis"
+   ]
+  },
+  {
+   "id": "khepri",
+   "n": "Khépri",
+   "t": "Dieu du soleil levant",
+   "g": "Divinités solaires",
+   "dom": [
+    "le soleil levant",
+    "la renaissance"
+   ],
+   "rep": "Scarabée poussant le disque solaire",
+   "sym": [
+    "scarabée"
+   ],
+   "cu": [
+    "Héliopolis"
+   ],
+   "fa": [
+    "Son nom est lié au verbe « devenir ».",
+    "Le scarabée roule une boule de bouse, image du soleil qui traverse le ciel.",
+    "Les scarabées sont des amulettes très répandues."
+   ],
+   "na": [
+    "Khepri",
+    "Kheper"
+   ]
+  },
+  {
+   "id": "aton",
+   "n": "Aton",
+   "t": "Disque solaire",
+   "g": "Divinités solaires",
+   "dom": [
+    "le disque solaire",
+    "le culte d'Akhenaton"
+   ],
+   "rep": "Disque solaire dont les rayons se terminent par des mains",
+   "sym": [
+    "disque aux rayons terminés par des mains"
+   ],
+   "cu": [
+    "Akhetaton (Amarna)"
+   ],
+   "fa": [
+    "Le pharaon Akhénaton lui voue un culte exclusif.",
+    "Il est représenté par un disque dont les rayons se terminent par des mains.",
+    "Après Akhénaton, son culte est abandonné."
+   ],
+   "na": [
+    "Aten"
+   ]
+  }
+ ]
+}
